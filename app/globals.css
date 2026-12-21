@@ -119,15 +119,6 @@ figure {
   color: var(--tinta);
 }
 
-.correo {
-  font-size: 18px;
-  font-weight: 500;
-  text-decoration-thickness: 2px;
-}
-
-.correo:hover {
-  text-decoration-thickness: 3px;
-}
 
 /* Sistemas */
 

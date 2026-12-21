@@ -69,7 +69,7 @@ export const sistemas: Sistema[] = [
       w: 1200,
       h: 556,
       pie: "Historial de eventos de un sello, con los montos ocultos",
-      movil: { src: img("caja-m.jpg"), w: 855, h: 461 },
+      movil: { src: img("caja-m.jpg"), w: 420, h: 361 },
     },
     texto:
       "Punto de venta web para que sellos independientes vendan su merch en eventos, cada uno con su propia cuenta. Permite llevar el inventario, cobrar y cuadrar la caja de cada evento, incluso cuando se cae la señal.",
