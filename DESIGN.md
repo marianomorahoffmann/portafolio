@@ -1,262 +1,335 @@
 ---
 name: Mariano Mora Hoffmann, portafolio
-description: Portafolio armado como la hoja de producción de un evento.
+description: Tres sistemas en producción, cada uno con su captura sobre un escenario gris claro, en un blanco limpio con una sola tipografía.
 colors:
-  papel: "#ffffff"
-  tinta: "#111111"
-  gris: "#5f5f5b"
-  filete: "#d6d6d2"
-  lavado: "#f5f5f2"
-  destacador: "#ffd60a"
+  tinta: "#121211"
+  fondo: "#fbfbf9"
+  escena: "#efefeb"
+  texto: "#383835"
+  gris: "#6b6b66"
+  linea: "#e3e3de"
 typography:
   display:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "clamp(40px, 5.6vw, 84px)"
-    fontWeight: 800
-    lineHeight: 0.9
-    letterSpacing: "-0.01em"
-    fontVariation: "'wdth' 72"
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(42px, 5.8vw, 86px)"
+    fontWeight: 500
+    lineHeight: 0.96
+    letterSpacing: "-0.035em"
+  display-footer:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(38px, 5.4vw, 80px)"
+    fontWeight: 500
+    lineHeight: 1
+    letterSpacing: "-0.035em"
   headline:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "clamp(32px, 4vw, 52px)"
-    fontWeight: 800
-    lineHeight: 1.02
-    fontVariation: "'wdth' 75"
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(28px, 2.9vw, 40px)"
+    fontWeight: 500
+    lineHeight: 1.05
+    letterSpacing: "-0.032em"
   title:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "clamp(24px, 2.4vw, 32px)"
-    fontWeight: 800
-    lineHeight: 1.08
-    fontVariation: "'wdth' 80"
-  title-sm:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "22px"
-    fontWeight: 800
-    lineHeight: 1.15
-    fontVariation: "'wdth' 80"
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(24px, 2.3vw, 32px)"
+    fontWeight: 500
+    lineHeight: 1.1
+    letterSpacing: "-0.03em"
+  lead:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(22px, 2.15vw, 29px)"
+    fontWeight: 400
+    lineHeight: 1.36
+    letterSpacing: "-0.016em"
   figure:
-    fontFamily: "Archivo, system-ui, sans-serif"
-    fontSize: "22px"
-    fontWeight: 800
-    lineHeight: 1.5
-    fontVariation: "'wdth' 85"
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(22px, 2vw, 27px)"
+    fontWeight: 500
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
+  contact:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "clamp(22px, 2.4vw, 32px)"
+    fontWeight: 500
+    lineHeight: 1.55
+    letterSpacing: "-0.02em"
+  title-sm:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "19px"
+    fontWeight: 500
+    lineHeight: 1.55
+    letterSpacing: "-0.01em"
+  subtitle:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "18px"
+    fontWeight: 400
+    lineHeight: 1.55
   body:
-    fontFamily: "Archivo, system-ui, sans-serif"
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
     fontSize: "17px"
     fontWeight: 400
-    lineHeight: 1.5
-    fontFeature: "'tnum' 1"
-  caption:
-    fontFamily: "Archivo, system-ui, sans-serif"
+    lineHeight: 1.55
+  label:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "17px"
+    fontWeight: 500
+    lineHeight: 1.55
+  meta:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
     fontSize: "15px"
     fontWeight: 400
-    lineHeight: 1.5
-  label:
-    fontFamily: "Archivo, system-ui, sans-serif"
+    lineHeight: 1.55
+  meta-strong:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
+    fontSize: "15px"
+    fontWeight: 500
+    lineHeight: 1.55
+  caption:
+    fontFamily: "Host Grotesk, ui-sans-serif, system-ui, sans-serif"
     fontSize: "14px"
-    fontWeight: 700
-    lineHeight: 1.5
+    fontWeight: 400
+    lineHeight: 1.55
 rounded:
-  none: "0px"
-  mark: "1px"
+  escena: "3px"
+  imagen: "2px"
 spacing:
-  gutter: "max(4vw, 16px)"
-  sheet-max: "1320px"
-  section: "clamp(28px, 4vw, 56px)"
-  row: "16px"
-  column: "20px"
-  column-wide: "32px"
-  cell: "12px"
-  under-rule: "12px"
+  xs: "8px"
+  item: "22px"
+  md: "24px"
+  ficha: "44px"
+  gutter: "48px"
+  seccion: "84px"
+  sistema: "120px"
 components:
-  sheet-name:
+  pagina:
+    backgroundColor: "{colors.fondo}"
+    textColor: "{colors.tinta}"
+    typography: "{typography.body}"
+    width: "1240px"
+    padding: "0 max(5vw, 20px)"
+  cabecera:
     textColor: "{colors.tinta}"
     typography: "{typography.display}"
-    padding: "14px 0 0"
-  section-title:
-    textColor: "{colors.tinta}"
-    typography: "{typography.headline}"
-    padding: "12px 0 0"
-  column-header:
+    padding: "56px 0 44px"
+  enlace:
     textColor: "{colors.tinta}"
     typography: "{typography.label}"
-    padding: "8px 0"
-  row-summary:
-    backgroundColor: "{colors.papel}"
-    textColor: "{colors.tinta}"
-    typography: "{typography.body}"
-    padding: "16px 0"
-  row-summary-hover:
-    backgroundColor: "{colors.lavado}"
-  row-name:
-    textColor: "{colors.tinta}"
-    typography: "{typography.title}"
-  row-name-open:
-    backgroundColor: "{colors.destacador}"
-  status-mark:
-    backgroundColor: "{colors.destacador}"
-    textColor: "{colors.tinta}"
-    rounded: "{rounded.mark}"
-    padding: "1px 5px"
-  data-row:
-    textColor: "{colors.tinta}"
-    typography: "{typography.body}"
-    padding: "7px 0"
-  step-row:
-    textColor: "{colors.tinta}"
-    typography: "{typography.body}"
-    padding: "6px 0"
-  experience-row:
-    textColor: "{colors.tinta}"
-    typography: "{typography.body}"
-    padding: "16px 0"
-  caption:
+  escena:
+    backgroundColor: "{colors.escena}"
+    rounded: "{rounded.escena}"
+    padding: "clamp(14px, 4.2vw, 60px)"
+  escena-movil:
+    backgroundColor: "{colors.escena}"
+    rounded: "{rounded.escena}"
+    padding: "10px"
+  captura:
+    rounded: "{rounded.imagen}"
+    width: "100%"
+  captura-vertical:
+    rounded: "{rounded.imagen}"
+    width: "560px"
+  pie-de-captura:
     textColor: "{colors.gris}"
     typography: "{typography.caption}"
-  text-link:
+  ficha-titulo:
     textColor: "{colors.tinta}"
-    padding: "8px 0"
+    typography: "{typography.headline}"
+  ficha-resuelve:
+    textColor: "{colors.gris}"
+    typography: "{typography.subtitle}"
+    width: "30ch"
+  ficha-estado:
+    textColor: "{colors.tinta}"
+    typography: "{typography.meta-strong}"
+  ficha-stack:
+    textColor: "{colors.gris}"
+    typography: "{typography.meta}"
+    width: "34ch"
+  cifra:
+    textColor: "{colors.tinta}"
+    typography: "{typography.figure}"
+  texto-corrido:
+    textColor: "{colors.texto}"
+    typography: "{typography.body}"
+    width: "62ch"
+  bloque:
+    padding: "84px 0"
+  bloque-titulo:
+    textColor: "{colors.tinta}"
+    typography: "{typography.title}"
+  enfoque:
+    textColor: "{colors.tinta}"
+    typography: "{typography.lead}"
+  experiencia-item:
+    padding: "22px 0"
+  experiencia-cargo:
+    textColor: "{colors.tinta}"
+    typography: "{typography.title-sm}"
+  experiencia-meta:
+    textColor: "{colors.gris}"
+    typography: "{typography.meta}"
+  habilidad-termino:
+    textColor: "{colors.tinta}"
+    typography: "{typography.label}"
+  pie:
+    padding: "96px 0 64px"
+  pie-titulo:
+    textColor: "{colors.tinta}"
+    typography: "{typography.display-footer}"
+    width: "13ch"
+  correo-grande:
+    textColor: "{colors.tinta}"
+    typography: "{typography.contact}"
+  pie-links:
+    textColor: "{colors.gris}"
+    typography: "{typography.meta}"
 ---
 
 # Design System: Mariano Mora Hoffmann, portafolio
 
 ## Overview
 
-**Creative North Star: "La hoja de producción"**
+**Creative North Star: "La evidencia en su escenario"**
 
-El sistema es la planilla impresa que circula antes de un evento: una hoja blanca, tinta negra, filetes que separan filas y un destacador amarillo que alguien pasó a mano sobre lo que importa. Nada flota, nada se apila en tarjetas. La información se lee en columnas, como se lee un rider o una hoja de despacho, y cada fila se abre para mostrar su detalle en el mismo plano.
+Un sistema bien limpio y contemporáneo, construido para que un reclutador vea primero el trabajo y después lea. Lo único que ocupa espacio de verdad son las tres capturas reales: cada una va a todo el ancho sobre su propio escenario gris claro, casi cuadrado, y queda separada de él por un filete de un pixel. Todo lo demás es texto en blanco cálido y tinta casi negra, ordenado en dos columnas editoriales y separado por líneas finas.
 
-La densidad es de documento de trabajo, no de vitrina: texto a 17px, columnas fijas, cifras tabulares, títulos en Archivo angosto y en mayúsculas que se comportan como encabezados de planilla. La jerarquía sale del peso, del ancho de la letra y del grosor del filete, nunca del color ni de la profundidad. El color existe solo como un gesto: el amarillo marca el estado de cada sistema y la fila que está abierta.
+La jerarquía sale de la escala y del peso, nunca del color: una sola familia, Host Grotesk, en 500 para lo que nombra y 400 para lo que explica, con títulos en tipo oración y espaciado cerrado. La densidad es holgada (120px entre sistemas, 84px entre secciones) y el texto corrido no pasa de 62 caracteres por línea. Las acciones son enlaces subrayados; no hay botones, tarjetas ni píldoras. El único movimiento es que cada captura sube un poco y se asienta sobre su escenario al entrar en pantalla.
 
-Rechazos confirmados por el dueño: nada que parezca plantilla, nada que se lea como "hecho con IA", nada del vinilo de la versión anterior. La dirección elegida descarta además el hero con frase sobre una fila de tarjetas iguales.
+El dueño rechazó explícitamente lo que "acusa diseño IA": el botón redondeado, el punto verde de "en vivo", los pasos numerados, las esquinas grandes y la sombra difusa. También descartó los mundos temáticos (la hoja de producción, el vinilo, los créditos de disco), la letra Archivo y las angostas en mayúsculas, el amarillo de destacador y el aspecto de planilla. Limpio no significa vacío: que no se vea pobre lo sostienen la escala del nombre y el tamaño de las capturas.
 
 **Key Characteristics:**
-- Una hoja blanca con tinta casi negra; cero gradientes decorativos, cero sombras de elevación.
-- Filete grueso de 3px sobre cada encabezado de hoja; filetes de 1px entre filas.
-- Una sola familia, Archivo, con su eje de ancho (wdth) como herramienta de jerarquía.
-- Cifras tabulares en todo el documento.
-- Filas que se abren como `details`; el destacador pasa una vez sobre el estado al abrir.
+- Captura real a todo el ancho sobre un escenario gris claro (3px), con filete de 1px en vez de sombra.
+- Blanco cálido y tinta casi negra de un solo matiz, sin color de acento.
+- Una familia, Host Grotesk, en dos pesos (500 y 400), títulos en tipo oración con espaciado negativo.
+- Dos columnas editoriales 5/7 separadas por filetes de 1px; texto corrido a 62ch.
+- Enlaces subrayados como única forma de acción.
+- Un solo gesto de movimiento, ligado al scroll y apagado con reduced motion.
 
 ## Colors
 
-Monocromo de imprenta con un solo acento de destacador fluorescente.
+Una paleta neutra de un solo matiz cálido (todas las tintas comparten el tono 107 en OKLCH, con croma casi nulo) y sin color de acento.
 
 ### Primary
-- **Amarillo destacador** (`destacador`): marca exclusivamente el estado de cada sistema (dentro de `mark`), el nombre de la fila abierta (una franja baja, del 52% de alto a la altura del 62%, como trazo de plumón) y la selección de texto. Nunca es fondo de bloque, nunca es botón, nunca es borde.
+- **Tinta casi negra** (#121211): el nombre, todos los títulos, el rol, el estado, los enlaces, la selección de texto invertida y el anillo de foco de 2px. Rinde 18:1 sobre el fondo. Es lo más parecido a un acento que tiene el sistema, y por eso nunca se acompaña de otro color.
 
 ### Neutral
-- **Tinta** (`tinta`): todo el texto principal, los filetes gruesos de 3px, la línea bajo los encabezados de columna, el borde de 1px de las capturas, el signo más/menos y el anillo de foco.
-- **Papel** (`papel`): el único fondo. No hay superficies secundarias.
-- **Gris lápiz** (`gris`): texto secundario: el párrafo de enfoque, la bajada de cada título de sección, pies de captura, notas, organización en experiencia, valores de habilidades. Cumple contraste AA sobre papel.
-- **Filete** (`filete`): los filetes finos de 1px entre filas, entre datos de la cabecera, entre pasos y entre habilidades; también el color de la barra de scroll.
-- **Lavado** (`lavado`): solo el fondo de hover de una fila de sistema, extendido 10px a cada lado para que el lavado sobresalga de la columna como un resaltado de lectura.
+- **Blanco cálido** (#fbfbf9): el fondo de toda la página. Casi puro, con apenas un tinte cálido para que no se vea clínico.
+- **Gris escenario** (#efefeb): solo el escenario detrás de cada captura. Es un paso tonal corto respecto del fondo (1,1:1), suficiente para enmarcar la captura sin volverse un bloque.
+- **Grafito** (#383835): el texto corrido de las fichas, las viñetas, el recorrido, el detalle de cada cargo y la descripción de cada habilidad (11:1 sobre el fondo).
+- **Gris secundario** (#6b6b66): lo que acompaña sin competir: perfil, "qué resuelve", stack, fechas, organizaciones, pies de captura y los links del pie (5,2:1 sobre el fondo).
+- **Filete** (#e3e3de): las líneas de 1px entre secciones, entre cargos de la experiencia y sobre el pie de contacto. Nunca rellena superficies.
 
 ### Named Rules
-**The One Highlighter Rule.** El amarillo destacador solo marca estado y fila abierta (y la selección del usuario). Si aparece en un tercer lugar, deja de significar algo.
+**The No Accent Rule.** No hay color de acento. La jerarquía sale del tamaño, el peso y el paso entre tinta, grafito y gris; los enlaces son texto subrayado en tinta. Si una pantalla nueva parece pedir color, la respuesta es más escala o más aire, no un tono nuevo.
 
-**The Ink Hierarchy Rule.** Entre tinta y gris no hay tonos intermedios: el texto es principal (tinta) o secundario (gris). La jerarquía restante se hace con peso y ancho de letra.
+**The One Stage Rule.** El gris escenario existe solo detrás de las capturas. No se usa para tarjetas, bandas, fondos de sección, etiquetas ni estados de hover.
+
+`globals.css` todavía declara `--vivo` (#1f9a57), resto del punto verde de "en vivo" que el dueño pidió sacar. Ningún elemento lo usa y no forma parte del sistema.
 
 ## Typography
 
-**Display Font:** Archivo (con system-ui, sans-serif), cargada desde Google Fonts vía `next/font` con el eje `wdth` habilitado (rango 62% a 125%).
-**Body Font:** Archivo, la misma familia a ancho normal.
+**Display Font:** Host Grotesk (con ui-sans-serif, system-ui, sans-serif)
+**Body Font:** Host Grotesk (con ui-sans-serif, system-ui, sans-serif)
 
-**Character:** Una grotesca de planilla. Angosta, pesada y en mayúsculas es el rotulado de la hoja; a ancho normal y peso 400 es el texto de trabajo. Una sola familia hace que el documento se sienta impreso por una sola máquina.
+**Character:** Una grotesca contemporánea de formas abiertas, cargada como fuente variable con next/font. Una sola familia en dos pesos hace todo el trabajo: el peso medio y el espaciado cerrado le dan presencia a los títulos sin recurrir a negritas pesadas ni a mayúsculas.
 
 ### Hierarchy
-- **Display** (800, `clamp(40px, 5.6vw, 84px)`, interlineado 0.9, ancho 72%, mayúsculas): el nombre en la cabecera y el llamado del pie ("Disponible para práctica profesional", que usa `clamp(40px, 6vw, 84px)`, interlineado 0.92 y se limita a 14ch). En pantallas de 640px o menos el nombre queda fijo en 40px.
-- **Headline** (800, `clamp(32px, 4vw, 52px)`, interlineado 1.02, ancho 75%, mayúsculas): títulos de sección (Sistemas, Experiencia, Habilidades).
-- **Title** (800, `clamp(24px, 2.4vw, 32px)`, interlineado 1.08, ancho 80%): nombre de cada sistema en su fila.
-- **Title small** (800, 22px, interlineado 1.15, ancho 80%): cargo en cada fila de experiencia.
-- **Figure** (800, 22px, ancho 85%): la cifra destacada dentro de una fila abierta ("+100 clientes...").
-- **Body** (400, 17px, interlineado 1.5; 16px en 640px o menos): todo el texto corrido. Párrafos de detalle limitados a 62ch, enfoque a 56ch, bajadas de sección a 52ch. Las etiquetas de lista de datos (`dt`) y los números de paso suben a 700 sin cambiar tamaño.
-- **Caption** (400, 15px, gris): pies de captura y notas.
-- **Label** (700, 14px): encabezados de columna de las tablas.
+- **Display** (500, clamp(42px, 5.8vw, 86px), 0.96; 38px bajo 640px): el nombre en la cabecera. Aparece una vez.
+- **Display Footer** (500, clamp(38px, 5.4vw, 80px), 1): el cierre "Disponible para práctica profesional", limitado a 13ch.
+- **Headline** (500, clamp(28px, 2.9vw, 40px), 1.05): el nombre de cada sistema en su ficha.
+- **Title** (500, clamp(24px, 2.3vw, 32px), 1.1): los títulos de sección (Enfoque, Experiencia, Habilidades).
+- **Lead** (400, clamp(22px, 2.15vw, 29px), 1.36): el párrafo de Enfoque, en tinta y con `text-wrap: pretty`.
+- **Figure** (500, clamp(22px, 2vw, 27px), 1.2): la cifra de un sistema ("+100 clientes, envíos a todo Chile"), sobre el texto.
+- **Contact** (500, clamp(22px, 2.4vw, 32px)): el correo grande del pie, subrayado a 7px.
+- **Title Small** (500, 19px): el cargo en la lista de experiencia.
+- **Subtitle** (400, 18px): "qué resuelve" bajo el nombre del sistema, en gris y a 30ch.
+- **Body** (400, 17px, 1.55; 16px bajo 640px): todo el texto corrido, a 62ch como máximo.
+- **Label** (500, 17px): el rol en la cabecera, el título del recorrido, los términos de habilidades y la fila de links de cada sistema.
+- **Meta** (400, 15px; 500 para el estado): estado, stack, fechas, organizaciones y links del pie. Las fechas usan cifras tabulares y no se cortan.
+- **Caption** (400, 14px): el pie de cada captura, en gris.
 
 ### Named Rules
-**The Width Axis Rule.** El ancho de Archivo se angosta a medida que sube el rango: 72% para el display, 75% para secciones, 80% para nombres de fila y cargos, 85% para la cifra; el cuerpo queda a 100%. El código lo aplica con `font-stretch`, que mueve el eje `wdth`. No se usa ninguna otra familia para conseguir contraste.
+**The Two Weights Rule.** Host Grotesk en 500 para todo lo que nombra (nombre, títulos, rol, estado, links, términos) y 400 para todo lo que explica. No hay 600 ni más, y no entra una segunda familia.
 
-**The Tabular Rule.** Todo el documento usa cifras tabulares (`font-variant-numeric: tabular-nums` en `body`), para que fechas y años alineen en columna como en una planilla.
+**The Sentence Case Rule.** Los títulos van en tipo oración con espaciado negativo, más cerrado cuanto más grande (de -0.01em a 19px hasta -0.035em en el display). Nunca mayúsculas espaciadas ni etiquetas sobre los títulos.
 
 ## Layout
 
-La página es una hoja centrada de hasta 1320px con márgenes laterales de `max(4vw, 16px)`. Cada bloque (cabecera, secciones, pie) es una "hoja" independiente que abre con su filete grueso.
+Una columna centrada de hasta 1240px más dos márgenes fluidos de max(5vw, 20px). Dentro, casi todo se ordena en una grilla de dos columnas con 48px de separación: la cabecera en 7fr/5fr (el nombre a la izquierda, el perfil a la derecha, alineados abajo) y las fichas y secciones en 5fr/7fr (el título a la izquierda, el contenido a la derecha).
 
-- **Cabecera:** dos columnas (`1.1fr` / `1fr`, separación `clamp(24px, 5vw, 80px)`): nombre arriba a la izquierda, párrafo de enfoque debajo, lista de datos a la derecha ocupando ambas filas. Cada dato es una mini fila de dos columnas (etiqueta de 6.5em y valor).
-- **Tabla de sistemas:** una grilla compartida de seis columnas (`1.5fr 2fr 1.7fr 1fr 0.5fr 28px`: sistema, qué resuelve, stack, estado, desde, signo) que usan por igual el encabezado de columnas y cada `summary`, con 20px entre columnas. La fila abierta se divide en `7fr` de captura (fija con `position: sticky` a 16px del borde superior mientras se lee) y `5fr` de información.
-- **Experiencia:** tres columnas (fecha de 9em, cargo, detalle de `1.4fr`) con 32px entre columnas.
-- **Habilidades:** dos columnas de listas de definición, cada entrada con etiqueta de 8.5em.
-- **Ritmo vertical:** secciones con `clamp(28px, 4vw, 56px)` arriba y abajo; filas con 16px; 12px entre el filete grueso y su título; 18px entre el título de sección y la tabla.
+Cada sistema es un bloque vertical: el escenario con la captura a todo el ancho, el pie de captura 12px debajo, la ficha 44px más abajo y 120px de aire antes del siguiente sistema. Después de los tres sistemas vienen las secciones de texto, cada una con 84px arriba y abajo, un filete de 1px en su borde superior y el título fijo (sticky, a 32px del borde) mientras se lee la columna derecha. El texto corrido se limita a 62ch, "qué resuelve" a 30ch y el stack a 34ch.
 
-**Responsive.**
-- **960px o menos:** la cabecera pasa a una columna (nombre, datos, enfoque). Desaparece el encabezado de columnas y cada celda del `summary` lleva su propia etiqueta en negrita (7.5em) apilada; el signo queda arriba a la derecha. La fila abierta y la experiencia pasan a una columna.
-- **640px o menos:** cada `summary` se vuelve un bloque corrido: nombre, qué resuelve en su línea, y estado y año en línea ("En producción · desde 2026"). El stack se saca del `summary` y aparece al inicio de la información abierta. El párrafo de enfoque sale de la cabecera y baja al final de la tabla de sistemas. Habilidades queda en una columna; el cuerpo baja a 16px.
+Bajo 900px todas las grillas pasan a una columna, el título de sección deja de ser fijo y las separaciones se acortan (22px en la cabecera, 28px en la ficha, 24px y 64px de padding en las secciones). Bajo 640px el cuerpo baja a 16px, el nombre a 38px, el escenario a 10px de padding, el aire entre sistemas a 76px y las habilidades a una columna. En ese mismo corte cada captura cambia, con `<picture>`, a un recorte hecho para teléfono (390×560 para la tienda y la agenda, 420×361 para la caja), en vez de achicar la captura de escritorio.
+
+### Named Rules
+**The Five Seven Rule.** Toda sección de texto usa la misma grilla 5fr/7fr con 48px entre columnas: título a la izquierda, contenido a la derecha. Una sección nueva entra en esa grilla, no inventa otra.
 
 ## Elevation & Depth
 
-El sistema es plano. No hay sombras de elevación, capas ni desenfoques: todo vive sobre el mismo papel y la profundidad la ponen los filetes. El único `box-shadow` del código es un recurso de lavado: en hover de fila, dos sombras sólidas sin desenfoque (`-10px 0 0` y `10px 0 0` en `lavado`) estiran el fondo hacia los lados. No proyecta profundidad y no debe copiarse como sombra.
+El sistema es plano. No hay sombras de elevación: la profundidad sale solo del paso tonal entre el fondo y el escenario, y del filete que separa la captura de su escenario. Ese filete se dibuja con `box-shadow` para no alterar la caja de la imagen, pero no tiene desenfoque: es una línea, no una sombra.
+
+### Shadow Vocabulary
+- **Filete de captura** (`box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08)`): solo en la imagen de cada captura, para que su borde blanco no se funda con el escenario.
 
 ### Named Rules
-**The Same Sheet Rule.** Abrir una fila no la levanta: el detalle se despliega en el mismo plano, entre los mismos filetes.
+**The Hairline Rule.** Lo que necesita borde recibe una línea de 1px (el filete de captura o el filete #e3e3de entre secciones), nunca una sombra con desenfoque ni un contorno grueso.
 
 ## Shapes
 
-Forma de imprenta: esquinas rectas en todo. El único radio es 1px en el `mark` del estado, para que el destacador no corte en seco. El lenguaje formal está en los trazos:
-
-- **Filete grueso** (3px, tinta): sobre el nombre, sobre la lista de datos, sobre cada título de sección y sobre el llamado del pie. Marca el inicio de una hoja.
-- **Línea de encabezado** (1px, tinta): bajo los encabezados de columna y sobre la lista de pasos.
-- **Filete fino** (1px, filete): entre filas, datos, pasos, experiencias y habilidades.
-- **Marco de captura** (1px, tinta): alrededor de cada captura de sistema.
-- **Signo más/menos:** dos barras de 18×2px en tinta; al abrir, la vertical rota a horizontal y queda un menos.
+Formas casi cuadradas. El escenario tiene 3px de radio y la imagen 2px, apenas para suavizar el canto; todo lo demás (secciones, listas, separadores) tiene esquinas rectas. No hay círculos, píldoras ni contenedores redondeados. La línea es el elemento recurrente: filetes de 1px entre bloques y subrayados de 1px en los enlaces, con 4px de separación del texto (7px en el correo grande) y 2px de grosor al pasar el cursor.
 
 ## Components
 
-### Fila de sistema (signature)
-Una fila de planilla que se abre en el lugar.
-- **Estructura:** `details` con `name="sistema"` (solo una abierta a la vez; la primera viene abierta) y un `summary` sobre la grilla de seis columnas. Sin marcador nativo.
-- **Reposo:** fondo papel, filete fino abajo, 16px arriba y abajo, celdas alineadas a la línea base.
-- **Hover:** fondo lavado que sobresale 10px por lado, y el nombre se subraya (2px, separado 5px).
-- **Foco:** anillo de 2px en tinta, separado 2px.
-- **Abierta:** el nombre recibe la franja de destacador baja; el signo pasa a menos; el estado se repinta con el destacador de izquierda a derecha.
-- **Contenido abierto:** captura con marco de 1px y pie gris; texto de hasta 62ch; cifra opcional; nota gris; viñetas; subtítulo de recorrido a 17px/800; lista de pasos numerada; fila de links.
-- **Movimiento** (solo con `prefers-reduced-motion: no-preference`): el destacador del estado crece de 0% a 100% en 0.55s con `cubic-bezier(0.22, 1, 0.36, 1)`, una sola vez al abrir; el signo rota en 0.25s `ease-out`; donde el navegador soporta `interpolate-size`, la altura del contenido se anima en 0.35s `ease-out`.
+### Buttons
+No hay botones. Toda acción (correo, GitHub, visitar el sitio, ver código) es un enlace de texto.
+- **Shape:** sin contenedor, sin fondo, sin radio.
+- **Primary:** texto en tinta subrayado a 1px, con 4px de separación. En la ficha de cada sistema los enlaces van en 500 y en fila, con 26px entre ellos; en la cabecera heredan el peso del perfil.
+- **Hover / Focus:** el subrayado engrosa a 2px en 0.2s con la curva suave (cubic-bezier(0.22, 1, 0.36, 1)). El foco visible es un contorno de 2px en tinta a 3px del texto. La selección de texto se invierte: fondo tinta, letra blanca cálida.
 
-### Marca de estado
-- **Style:** texto en tinta sobre destacador, relleno 1px por 5px, radio 1px, corte limpio entre líneas (`box-decoration-break: clone`). Pintada como fondo de gradiente para poder animar su ancho.
-- **Uso:** solo el estado de un sistema ("En producción", "En uso en eventos").
+### Navigation
+No hay barra de navegación. La cabecera hace ese trabajo: el nombre en display a la izquierda y, a la derecha, el rol en 500 y tinta, estudios y búsqueda en gris, y debajo el correo y GitHub como enlaces subrayados, uno junto al otro y con el mismo trato. Bajo 640px la cabecera se compacta (28px arriba, 24px abajo) y el nombre baja a 38px.
 
-### Encabezado de hoja
-- **Style:** filete grueso de 3px en tinta y debajo el título en mayúsculas angostas a la izquierda; a la derecha, en línea base, una bajada gris de hasta 52ch cuando existe. Se rompe en dos líneas si no cabe.
+### Escenario con captura (signature)
+El componente que define el sistema. Un panel gris escenario de 3px de radio y padding fluido (de 14px a 60px) centra la captura real del sistema; la imagen ocupa todo el ancho, con 2px de radio y el filete de 1px. Si la captura es vertical (alto mayor que 0,7 veces el ancho) se limita a 560px y queda centrada; bajo 640px vuelve al ancho completo. Cuando el sistema tiene sitio público, todo el escenario es un enlace a ese sitio, sin subrayado; si no lo tiene, es un panel sin enlace. El pie de captura va debajo, fuera del escenario, en caption gris.
 
-### Encabezado de columnas
-- **Style:** fila de etiquetas a 14px/700 sobre la grilla de la tabla, con 8px arriba y abajo y una línea de 1px en tinta debajo. Oculta para lectores de pantalla (cada celda ya tiene su etiqueta) y oculta bajo 960px.
+**Movimiento (asentar):** al entrar en pantalla, la imagen parte 2,5vw más abajo (como máximo 36px) y al 98% de su tamaño, y se asienta en su lugar mientras recorre el primer 70% de su entrada. Va ligado al scroll (`animation-timeline: view()`), sin JavaScript, con curva lineal porque el avance lo pone el scroll. Solo corre bajo `prefers-reduced-motion: no-preference` y donde el navegador soporta línea de tiempo de vista; en cualquier otro caso la imagen está quieta en su lugar.
 
-### Lista de datos
-- **Style:** pares etiqueta/valor en dos columnas, etiqueta a 700, filetes finos entre pares, 7px de relleno (5px bajo 640px). Usada en la cabecera (etiqueta de 6.5em) y en habilidades (8.5em, valor en gris).
+### Ficha de sistema
+Dos columnas 5fr/7fr bajo cada captura. A la izquierda, el nombre en headline, "qué resuelve" en subtitle gris, el estado en meta 500 y tinta 24px más abajo ("En producción", escrito, sin indicador de color) y el stack en meta gris. A la derecha, la cifra si la hay, el texto corrido en grafito, las viñetas (lista con disco nativo, 8px entre ítems), el recorrido y la fila de enlaces.
 
-### Lista de pasos
-- **Style:** lista numerada sin viñetas, número a 700 en una columna de 2em, línea de tinta arriba y filetes finos entre pasos, 6px de relleno.
+### Recorrido en prosa
+El proceso de cada sistema se escribe como una sola frase, no como pasos numerados: el título del recorrido en 500 y tinta, seguido de los pasos en minúscula unidos por comas y una "y" final ("Recorrido de un pedido: pago, despacho o retiro, entrega y liquidación a la banda."). Va en grafito, a 62ch.
 
-### Fila de experiencia
-- **Style:** fecha, cargo con su organización en gris, y detalle, en tres columnas con filete fino abajo y 16px de relleno.
+### Sección editorial
+Un filete de 1px arriba, 84px de padding vertical y la grilla 5fr/7fr. El título de sección (title) queda fijo a 32px del borde superior mientras se lee la columna derecha; bajo 900px deja de ser fijo. La sección Enfoque usa un solo párrafo en lead.
 
-### Links
-- **Style:** texto en tinta con subrayado de 1px separado 3px; en hover el subrayado sube a 2px. En las filas de links van a 700 con 8px de área vertical y 22px entre ellos. El correo del pie es el link más grande del sitio (700, `clamp(22px, 2.6vw, 32px)`, subrayado de 2px).
-- **Foco:** anillo de 2px en tinta separado 3px, en todo elemento enfocable.
+### Lista de experiencia
+Una lista ordenada sin marcadores. Cada cargo tiene 22px arriba y abajo y un filete de 1px que lo separa del anterior (el primero no lleva filete ni padding superior). En la primera línea, el cargo en title-sm y la fecha en meta gris con cifras tabulares, alineados por la línea base a los extremos; debajo, la organización en meta gris y el detalle en grafito a 62ch. Es una lista con texto en bloque, no una tabla de columnas.
+
+### Grilla de habilidades
+Una lista de definiciones en dos columnas (26px entre filas, 40px entre columnas): el término en label y tinta, la descripción en body grafito. Bajo 640px pasa a una columna con 20px entre filas.
+
+### Pie de contacto
+Un filete de 1px arriba y 96px de aire antes del cierre en display-footer, limitado a 13ch. Debajo, el correo en contact y subrayado a 7px, y al final una fila de links pequeños en meta gris (GitHub, el sitio, la ciudad como texto sin enlace).
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** abrir cada hoja (cabecera, sección, pie) con el filete grueso de 3px en tinta y separar filas con filetes de 1px en `filete`.
-- **Do** construir jerarquía con el eje de ancho de Archivo (72%, 75%, 80%, 85%) y el peso 800, no con otra familia ni con color.
-- **Do** reservar el destacador para el estado de cada sistema y la fila abierta.
-- **Do** presentar sistemas y experiencias como filas de una tabla con columnas compartidas, que se abren en el mismo plano.
-- **Do** mantener las cifras tabulares y los textos corridos dentro de 52 a 62ch.
-- **Do** dejar toda animación detrás de `prefers-reduced-motion: no-preference`.
+- **Do** mostrar cada sistema primero con su captura real a todo el ancho, sobre el escenario gris (#efefeb, 3px de radio, padding clamp(14px, 4.2vw, 60px)), antes que cualquier texto suyo.
+- **Do** separar la captura de su escenario con el filete de 1px (`0 0 0 1px rgb(0 0 0 / 0.08)`) y 2px de radio.
+- **Do** usar Host Grotesk en 500 para nombrar y 400 para explicar, con títulos en tipo oración y espaciado negativo.
+- **Do** resolver toda acción como enlace subrayado en tinta (1px, 4px de separación, 2px al pasar el cursor).
+- **Do** escribir el estado de un sistema en texto ("En producción", "En uso en eventos") y su proceso como una frase.
+- **Do** ordenar cada sección nueva en la grilla 5fr/7fr con 48px entre columnas y un filete de 1px arriba.
+- **Do** servir con `<picture>` un recorte propio para teléfono bajo 640px, en vez de achicar la captura de escritorio.
+- **Do** dejar quieto todo movimiento nuevo salvo bajo `prefers-reduced-motion: no-preference`.
 
 ### Don't:
-- **Don't** usar tarjetas, píldoras ni sombras de elevación; el lavado lateral del hover de fila no es una sombra para reutilizar.
-- **Don't** armar un hero con frase sobre una fila de tarjetas iguales.
-- **Don't** usar el destacador como fondo de bloque, botón o borde, ni en un tercer lugar del documento.
-- **Don't** agregar una segunda familia tipográfica ni redondear esquinas más allá del 1px del `mark`.
-- **Don't** traer de vuelta el vinilo ni cualquier recurso que haga ver el sitio como plantilla.
+- **Don't** usar botones redondeados ni píldoras: el dueño los rechazó por "MUY IA".
+- **Don't** poner puntos verdes de "en vivo" ni indicadores de estado en color.
+- **Don't** mostrar procesos como pasos numerados en grilla ni en tarjetas.
+- **Don't** usar radios de más de 3px ni sombras con desenfoque.
+- **Don't** usar Archivo ni letras angostas en mayúsculas espaciadas, ni etiquetas sobre los títulos.
+- **Don't** usar amarillo ni ningún color de destacador.
+- **Don't** presentar los sistemas como filas de tabla con columnas de atributos (responsable, estado, stack, link): nada que parezca planilla.
+- **Don't** llevar el sitio a un mundo temático o a una metáfora (hoja de producción, vinilo, créditos de disco, fanzine).
+- **Don't** meter contenido en tarjetas ni usar el gris escenario fuera de las capturas.
+- **Don't** achicar las capturas ni el nombre para que se vea más limpio: el dueño rechazó que se vea pobre o vacío.

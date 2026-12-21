@@ -1,175 +1,333 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T03:15:00Z",
+  "generatedAt": "2026-12-21T06:58:15.847Z",
   "title": "Design System: Mariano Mora Hoffmann, portafolio",
   "extensions": {
     "colorMeta": {
-      "destacador": {
-        "role": "primary",
-        "displayName": "Amarillo destacador",
-        "canonical": "#ffd60a",
-        "tonalRamp": ["oklch(24% 0.05 92)", "oklch(35% 0.08 92)", "oklch(47% 0.11 92)", "oklch(59% 0.14 92)", "oklch(71% 0.16 92)", "oklch(81% 0.17 92)", "oklch(88.5% 0.18 92)", "oklch(95% 0.07 92)"]
-      },
       "tinta": {
+        "role": "primary",
+        "displayName": "Tinta casi negra",
+        "canonical": "#121211",
+        "tonalRamp": [
+          "oklch(15% 0.0010 107)",
+          "oklch(26% 0.0014 107)",
+          "oklch(37% 0.0017 107)",
+          "oklch(48% 0.0020 107)",
+          "oklch(60% 0.0020 107)",
+          "oklch(72% 0.0018 107)",
+          "oklch(84% 0.0015 107)",
+          "oklch(95% 0.0010 107)"
+        ]
+      },
+      "fondo": {
         "role": "neutral",
-        "displayName": "Tinta",
-        "canonical": "#111111",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(17.8% 0 0)", "oklch(28% 0 0)", "oklch(40% 0 0)", "oklch(55% 0 0)", "oklch(70% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+        "displayName": "Blanco cálido",
+        "canonical": "#fbfbf9",
+        "tonalRamp": [
+          "oklch(15% 0.0013 107)",
+          "oklch(26% 0.0018 107)",
+          "oklch(37% 0.0022 107)",
+          "oklch(48% 0.0026 107)",
+          "oklch(60% 0.0026 107)",
+          "oklch(72% 0.0023 107)",
+          "oklch(84% 0.0019 107)",
+          "oklch(95% 0.0013 107)"
+        ]
+      },
+      "escena": {
+        "role": "neutral",
+        "displayName": "Gris escenario",
+        "canonical": "#efefeb",
+        "tonalRamp": [
+          "oklch(15% 0.0027 107)",
+          "oklch(26% 0.0037 107)",
+          "oklch(37% 0.0045 107)",
+          "oklch(48% 0.0053 107)",
+          "oklch(60% 0.0053 107)",
+          "oklch(72% 0.0048 107)",
+          "oklch(84% 0.0040 107)",
+          "oklch(95% 0.0027 107)"
+        ]
+      },
+      "texto": {
+        "role": "neutral",
+        "displayName": "Grafito",
+        "canonical": "#383835",
+        "tonalRamp": [
+          "oklch(15% 0.0026 107)",
+          "oklch(26% 0.0036 107)",
+          "oklch(37% 0.0043 107)",
+          "oklch(48% 0.0051 107)",
+          "oklch(60% 0.0051 107)",
+          "oklch(72% 0.0046 107)",
+          "oklch(84% 0.0038 107)",
+          "oklch(95% 0.0026 107)"
+        ]
       },
       "gris": {
         "role": "neutral",
-        "displayName": "Gris lápiz",
-        "canonical": "#5f5f5b",
-        "tonalRamp": ["oklch(15% 0.004 106)", "oklch(26% 0.005 106)", "oklch(36% 0.006 106)", "oklch(46% 0.006 106)", "oklch(58% 0.006 106)", "oklch(70% 0.005 106)", "oklch(83% 0.004 106)", "oklch(95% 0.003 106)"]
+        "displayName": "Gris secundario",
+        "canonical": "#6b6b66",
+        "tonalRamp": [
+          "oklch(15% 0.0039 107)",
+          "oklch(26% 0.0054 107)",
+          "oklch(37% 0.0065 107)",
+          "oklch(48% 0.0077 107)",
+          "oklch(60% 0.0077 107)",
+          "oklch(72% 0.0069 107)",
+          "oklch(84% 0.0058 107)",
+          "oklch(95% 0.0039 107)"
+        ]
       },
-      "filete": {
+      "linea": {
         "role": "neutral",
         "displayName": "Filete",
-        "canonical": "#d6d6d2",
-        "tonalRamp": ["oklch(15% 0.003 106)", "oklch(28% 0.004 106)", "oklch(42% 0.005 106)", "oklch(56% 0.005 106)", "oklch(69% 0.005 106)", "oklch(80% 0.005 106)", "oklch(87.5% 0.005 106)", "oklch(95% 0.004 106)"]
-      },
-      "lavado": {
-        "role": "neutral",
-        "displayName": "Lavado",
-        "canonical": "#f5f5f2",
-        "tonalRamp": ["oklch(15% 0.003 106)", "oklch(28% 0.003 106)", "oklch(42% 0.004 106)", "oklch(56% 0.004 106)", "oklch(70% 0.004 106)", "oklch(83% 0.004 106)", "oklch(92% 0.004 106)", "oklch(96.9% 0.004 106)"]
-      },
-      "papel": {
-        "role": "neutral",
-        "displayName": "Papel",
-        "canonical": "#ffffff",
-        "tonalRamp": ["oklch(15% 0 0)", "oklch(27% 0 0)", "oklch(40% 0 0)", "oklch(53% 0 0)", "oklch(66% 0 0)", "oklch(79% 0 0)", "oklch(91% 0 0)", "oklch(100% 0 0)"]
+        "canonical": "#e3e3de",
+        "tonalRamp": [
+          "oklch(15% 0.0034 107)",
+          "oklch(26% 0.0047 107)",
+          "oklch(37% 0.0057 107)",
+          "oklch(48% 0.0067 107)",
+          "oklch(60% 0.0067 107)",
+          "oklch(72% 0.0060 107)",
+          "oklch(84% 0.0050 107)",
+          "oklch(95% 0.0034 107)"
+        ]
       }
     },
     "typographyMeta": {
-      "display": { "displayName": "Display", "purpose": "Nombre en la cabecera y llamado del pie. Mayúsculas, Archivo a ancho 72% (font-stretch sobre el eje wdth). Fijo en 40px bajo 640px." },
-      "headline": { "displayName": "Headline", "purpose": "Títulos de sección bajo el filete grueso. Mayúsculas, ancho 75%." },
-      "title": { "displayName": "Title", "purpose": "Nombre de cada sistema en su fila. Ancho 80%; recibe la franja de destacador cuando la fila está abierta." },
-      "title-sm": { "displayName": "Title small", "purpose": "Cargo en cada fila de experiencia. Ancho 80%." },
-      "figure": { "displayName": "Figure", "purpose": "Cifra destacada dentro de una fila abierta. Ancho 85%." },
-      "body": { "displayName": "Body", "purpose": "Todo el texto corrido, con cifras tabulares. 16px bajo 640px. Párrafos de 52 a 62ch." },
-      "caption": { "displayName": "Caption", "purpose": "Pies de captura y notas, en gris." },
-      "label": { "displayName": "Label", "purpose": "Encabezados de columna de las tablas." }
+      "display": {
+        "displayName": "Display",
+        "purpose": "El nombre en la cabecera; 38px bajo 640px."
+      },
+      "display-footer": {
+        "displayName": "Display Footer",
+        "purpose": "El cierre del pie de contacto, limitado a 13ch."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "El nombre de cada sistema en su ficha."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Títulos de sección (Enfoque, Experiencia, Habilidades), fijos al hacer scroll sobre 900px."
+      },
+      "lead": {
+        "displayName": "Lead",
+        "purpose": "El párrafo de Enfoque, en tinta."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "La cifra de un sistema, sobre su texto."
+      },
+      "contact": {
+        "displayName": "Contact",
+        "purpose": "El correo grande del pie, subrayado a 7px."
+      },
+      "title-sm": {
+        "displayName": "Title Small",
+        "purpose": "El cargo en la lista de experiencia."
+      },
+      "subtitle": {
+        "displayName": "Subtitle",
+        "purpose": "Qué resuelve cada sistema, en gris y a 30ch."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Texto corrido a 62ch; 16px bajo 640px."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Rol, título del recorrido, términos de habilidades y enlaces de cada sistema."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Stack, fechas (cifras tabulares), organizaciones y links del pie, en gris."
+      },
+      "meta-strong": {
+        "displayName": "Meta Strong",
+        "purpose": "El estado de cada sistema, escrito en tinta."
+      },
+      "caption": {
+        "displayName": "Caption",
+        "purpose": "El pie de cada captura, en gris."
+      }
     },
-    "fontAxes": [
-      { "family": "Archivo", "axis": "wdth", "range": "62% 125%", "usedValues": ["72%", "75%", "80%", "85%", "100%"], "appliedWith": "font-stretch", "purpose": "El ancho se angosta a medida que sube el rango jerárquico; el cuerpo queda a 100%." }
-    ],
-    "strokes": [
-      { "name": "filete-grueso", "value": "3px solid var(--tinta)", "purpose": "Abre cada hoja: sobre el nombre, la lista de datos, cada título de sección y el llamado del pie." },
-      { "name": "linea-encabezado", "value": "1px solid var(--tinta)", "purpose": "Bajo los encabezados de columna, sobre la lista de pasos y como marco de las capturas." },
-      { "name": "filete-fino", "value": "1px solid var(--filete)", "purpose": "Entre filas, datos, pasos, experiencias y habilidades." }
-    ],
     "shadows": [
-      { "name": "lavado-lateral", "value": "-10px 0 0 #f5f5f2, 10px 0 0 #f5f5f2", "purpose": "No es elevación: estira 10px por lado el fondo de hover de la fila de sistema. El sistema es plano." }
+      {
+        "name": "filete-captura",
+        "value": "0 0 0 1px rgb(0 0 0 / 0.08)",
+        "purpose": "Línea de 1px sin desenfoque alrededor de la imagen de cada captura, para que su borde no se funda con el escenario. No es elevación."
+      }
     ],
     "motion": [
-      { "name": "destacar", "value": "0.55s cubic-bezier(0.22, 1, 0.36, 1) both", "purpose": "El destacador del estado crece de 0% a 100% de ancho una vez al abrir una fila." },
-      { "name": "signo", "value": "transform 0.25s ease-out", "purpose": "La barra vertical del más rota a horizontal al abrir." },
-      { "name": "despliegue", "value": "height 0.35s ease-out, content-visibility 0.35s allow-discrete", "purpose": "Altura del contenido de la fila, solo donde existe interpolate-size." },
-      { "name": "guardia", "value": "@media (prefers-reduced-motion: no-preference)", "purpose": "Toda animación vive detrás de esta consulta." }
+      {
+        "name": "suave",
+        "value": "cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Curva de las transiciones de estado; hoy, el grosor del subrayado de los enlaces."
+      },
+      {
+        "name": "subrayado",
+        "value": "text-decoration-thickness 0.2s cubic-bezier(0.22, 1, 0.36, 1)",
+        "purpose": "Hover de todo enlace: el subrayado pasa de 1px a 2px."
+      },
+      {
+        "name": "asentar",
+        "value": "@keyframes asentar { from { transform: translateY(min(36px, 2.5vw)) scale(0.98); } to { transform: none; } } .escena img { animation: asentar linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; }",
+        "purpose": "Única animación del sistema: cada captura sube un poco y se asienta sobre su escenario al entrar en pantalla, ligada al scroll y sin JavaScript. Solo dentro de @media (prefers-reduced-motion: no-preference) y @supports (animation-timeline: view()); en cualquier otro caso la imagen queda quieta."
+      }
     ],
     "breakpoints": [
-      { "name": "tablet", "value": "960px", "purpose": "Cabecera a una columna; sin encabezado de columnas; celdas del summary apiladas con etiqueta propia; fila abierta y experiencia a una columna." },
-      { "name": "mobile", "value": "640px", "purpose": "Summary corrido (nombre, qué resuelve, estado · desde año); stack dentro de la fila abierta; enfoque al final de la tabla; habilidades a una columna; cuerpo a 16px." }
+      {
+        "name": "una-columna",
+        "value": "900px",
+        "purpose": "max-width: todas las grillas pasan a una columna, el título de sección deja de ser fijo y las separaciones se acortan."
+      },
+      {
+        "name": "telefono",
+        "value": "640px",
+        "purpose": "max-width: cuerpo a 16px, nombre a 38px, escenario a 10px de padding, habilidades a una columna, y <picture> sirve el recorte móvil de cada captura (tienda-m 390×560, caja-m 420×361, sala-m 390×560)."
+      }
     ]
   },
   "components": [
     {
-      "name": "Fila de sistema",
-      "kind": "custom",
-      "refersTo": "row-summary",
-      "description": "Fila de planilla que se abre en el lugar: nombre, qué resuelve, stack, estado, año y signo más/menos. Una sola abierta a la vez.",
-      "html": "<details class=\"ds-fila\" name=\"ds-sistema\" open><summary><span class=\"ds-nom\">Tienda Invisible</span><span>E-commerce de música y merch</span><span>Next.js, TypeScript, PostgreSQL</span><span><mark class=\"ds-mark\">En producción</mark></span><span class=\"ds-num\">2026</span><span class=\"ds-sig\" aria-hidden=\"true\"></span></summary><div class=\"ds-abierto\"><p>Detalle del sistema, su proceso y sus links.</p></div></details><details class=\"ds-fila\" name=\"ds-sistema\"><summary><span class=\"ds-nom\">Caja Doblecara</span><span>Punto de venta sin señal</span><span>JavaScript, PWA</span><span><mark class=\"ds-mark\">En uso en eventos</mark></span><span class=\"ds-num\">2026</span><span class=\"ds-sig\" aria-hidden=\"true\"></span></summary><div class=\"ds-abierto\"><p>Detalle del sistema.</p></div></details>",
-      "css": ".ds-fila { border-bottom: 1px solid var(--filete, #d6d6d2); font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-fila summary { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,2fr) minmax(0,1.7fr) minmax(0,1fr) minmax(0,0.5fr) 28px; gap: 20px; align-items: baseline; padding: 16px 0; cursor: pointer; list-style: none; } .ds-fila summary::-webkit-details-marker { display: none; } .ds-fila summary:hover { background: #f5f5f2; box-shadow: -10px 0 0 #f5f5f2, 10px 0 0 #f5f5f2; } .ds-fila summary:focus-visible { outline: 2px solid var(--tinta, #111111); outline-offset: 2px; } .ds-nom { font-size: clamp(24px, 2.4vw, 32px); font-weight: 800; font-stretch: 80%; line-height: 1.08; justify-self: start; } .ds-fila summary:hover .ds-nom { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; } .ds-fila[open] .ds-nom { background: linear-gradient(var(--destacador, #ffd60a), var(--destacador, #ffd60a)) no-repeat 0 62% / 100% 52%; } .ds-mark { background: linear-gradient(var(--destacador, #ffd60a), var(--destacador, #ffd60a)) no-repeat 0 0 / 100% 100%; color: var(--tinta, #111111); padding: 1px 5px; margin: 0 -2px; border-radius: 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; } .ds-sig { position: relative; width: 18px; height: 18px; align-self: center; justify-self: end; } .ds-sig::before, .ds-sig::after { content: \"\"; position: absolute; left: 0; top: 8px; width: 18px; height: 2px; background: var(--tinta, #111111); } .ds-sig::after { transform: rotate(90deg); } .ds-fila[open] .ds-sig::after { transform: rotate(0deg); } .ds-abierto { padding: 4px 0 36px; max-width: 62ch; } @media (prefers-reduced-motion: no-preference) { .ds-fila[open] .ds-mark { animation: ds-destacar 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; } .ds-sig::after { transition: transform 0.25s ease-out; } @keyframes ds-destacar { from { background-size: 0% 100%; } to { background-size: 100% 100%; } } }"
+      "name": "Enlace de acción",
+      "kind": "button",
+      "refersTo": "enlace",
+      "description": "La única forma de acción: texto en tinta subrayado a 1px, que engrosa a 2px al pasar el cursor. No hay botones.",
+      "html": "<p class=\"ds-enlaces\"><a class=\"ds-enlace\" href=\"#\">Visitar tiendainvisible.cl</a><a class=\"ds-enlace\" href=\"#\">Ver código</a></p>",
+      "css": ".ds-enlaces { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 0; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; font-size: 17px; font-weight: 500; line-height: 1.55; color: var(--tinta, #121211); } .ds-enlace { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness 0.2s cubic-bezier(0.22, 1, 0.36, 1); } .ds-enlace:hover { text-decoration-thickness: 2px; } .ds-enlace:focus-visible { outline: 2px solid var(--tinta, #121211); outline-offset: 3px; }"
     },
     {
-      "name": "Marca de estado",
-      "kind": "chip",
-      "refersTo": "status-mark",
-      "description": "Destacador sobre el estado de un sistema. Único uso del amarillo fuera de la fila abierta.",
-      "html": "<p class=\"ds-estado\"><mark class=\"ds-mark\">En producción</mark></p>",
-      "css": ".ds-estado { margin: 0; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); } .ds-mark { background: linear-gradient(var(--destacador, #ffd60a), var(--destacador, #ffd60a)) no-repeat 0 0 / 100% 100%; color: var(--tinta, #111111); padding: 1px 5px; margin: 0 -2px; border-radius: 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }"
-    },
-    {
-      "name": "Encabezado de hoja",
-      "kind": "custom",
-      "refersTo": "section-title",
-      "description": "Filete grueso de 3px y título de sección en mayúsculas angostas, con bajada gris opcional en línea base.",
-      "html": "<div class=\"ds-titulo\"><h2>Sistemas</h2><p>Tres sistemas en uso real, diseñados desde cero a partir de cómo trabaja cada equipo.</p></div>",
-      "css": ".ds-titulo { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 24px; border-top: 3px solid var(--tinta, #111111); padding-top: 12px; margin-bottom: 18px; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); } .ds-titulo h2 { margin: 0; font-size: clamp(32px, 4vw, 52px); font-weight: 800; font-stretch: 75%; line-height: 1.02; text-transform: uppercase; } .ds-titulo p { margin: 0; color: var(--gris, #5f5f5b); max-width: 52ch; }"
-    },
-    {
-      "name": "Cabecera con lista de datos",
-      "kind": "custom",
-      "refersTo": "sheet-name",
-      "description": "Nombre en display angosto bajo filete grueso, y a la derecha la lista de datos etiqueta/valor con filetes finos.",
-      "html": "<header class=\"ds-cab\"><h1>Mariano Mora Hoffmann</h1><dl class=\"ds-datos\"><div><dt>Rol</dt><dd>Desarrollador full stack</dd></div><div><dt>Busca</dt><dd>Práctica profesional</dd></div><div><dt>Contacto</dt><dd><a class=\"ds-link\" href=\"#\">correo</a></dd></div></dl></header>",
-      "css": ".ds-cab { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px clamp(24px, 5vw, 80px); align-items: start; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-cab h1 { margin: 0; font-size: clamp(40px, 5.6vw, 84px); font-weight: 800; font-stretch: 72%; text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.9; border-top: 3px solid var(--tinta, #111111); padding-top: 14px; } .ds-datos { margin: 0; border-top: 3px solid var(--tinta, #111111); } .ds-datos div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--filete, #d6d6d2); } .ds-datos dt { font-weight: 700; } .ds-datos dd { margin: 0; } .ds-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; } .ds-link:hover { text-decoration-thickness: 2px; } .ds-link:focus-visible { outline: 2px solid var(--tinta, #111111); outline-offset: 3px; } @media (max-width: 960px) { .ds-cab { grid-template-columns: minmax(0, 1fr); } }"
-    },
-    {
-      "name": "Encabezado de columnas",
-      "kind": "custom",
-      "refersTo": "column-header",
-      "description": "Etiquetas de columna a 14px/700 sobre la grilla de la tabla, con línea de tinta debajo. Se oculta bajo 960px.",
-      "html": "<div class=\"ds-cols\" aria-hidden=\"true\"><span>Sistema</span><span>Qué resuelve</span><span>Stack</span><span>Estado</span><span>Desde</span><span></span></div>",
-      "css": ".ds-cols { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,2fr) minmax(0,1.7fr) minmax(0,1fr) minmax(0,0.5fr) 28px; gap: 20px; padding: 8px 0; border-bottom: 1px solid var(--tinta, #111111); font: 700 14px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); }"
-    },
-    {
-      "name": "Lista de pasos",
-      "kind": "custom",
-      "refersTo": "step-row",
-      "description": "Recorrido numerado del proceso dentro de una fila abierta.",
-      "html": "<ol class=\"ds-pasos\"><li>Elige día y horas</li><li>Recibe la confirmación</li><li>El estudio lo ve en su calendario</li></ol>",
-      "css": ".ds-pasos { list-style: none; counter-reset: ds-paso; margin: 0; padding: 0; border-top: 1px solid var(--tinta, #111111); font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-pasos li { counter-increment: ds-paso; display: grid; grid-template-columns: 2em minmax(0, 1fr); padding: 6px 0; border-bottom: 1px solid var(--filete, #d6d6d2); } .ds-pasos li::before { content: counter(ds-paso); font-weight: 700; }"
-    },
-    {
-      "name": "Fila de experiencia",
-      "kind": "custom",
-      "refersTo": "experience-row",
-      "description": "Fecha, cargo con organización en gris, y detalle, en tres columnas con filete fino.",
-      "html": "<div class=\"ds-job\"><p>2026 – hoy</p><div><h3>Administrador y Desarrollador</h3><p class=\"ds-org\">Tienda Invisible · Santiago</p></div><p>Desarrollo y operación de la tienda, del diseño de procesos a los despachos.</p></div>",
-      "css": ".ds-job { display: grid; grid-template-columns: 9em minmax(0, 1fr) minmax(0, 1.4fr); gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--filete, #d6d6d2); font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-job p, .ds-job h3 { margin: 0; } .ds-job h3 { font-size: 22px; font-weight: 800; font-stretch: 80%; line-height: 1.15; } .ds-org { color: var(--gris, #5f5f5b); } @media (max-width: 960px) { .ds-job { grid-template-columns: minmax(0, 1fr); } }"
-    },
-    {
-      "name": "Fila de links",
+      "name": "Cabecera",
       "kind": "nav",
-      "refersTo": "text-link",
-      "description": "Links de texto a 700 con subrayado de 1px que engrosa a 2px en hover; área vertical de 8px.",
-      "html": "<p class=\"ds-links\"><a href=\"#\">Ver sitio</a><a href=\"#\">Código en GitHub</a><span>Santiago, Chile</span></p>",
-      "css": ".ds-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); } .ds-links a { color: inherit; font-weight: 700; padding: 8px 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; } .ds-links a:hover { text-decoration-thickness: 2px; } .ds-links a:focus-visible { outline: 2px solid var(--tinta, #111111); outline-offset: 3px; } .ds-links span { padding: 8px 0; color: var(--gris, #5f5f5b); }"
+      "refersTo": "cabecera",
+      "description": "Hace de navegación: el nombre en display a la izquierda y, a la derecha, rol, estudios y el correo y GitHub como enlaces iguales.",
+      "html": "<header class=\"ds-cab\"><h1 class=\"ds-cab-nombre\">Mariano Mora Hoffmann</h1><div class=\"ds-perfil\"><p class=\"ds-rol\">Desarrollador full stack</p><p>Ingeniería Civil en Computación, Universidad de Chile, 5° año</p><p class=\"ds-acciones\"><a class=\"ds-cab-enlace\" href=\"#\">correo@dominio.cl</a><a class=\"ds-cab-enlace\" href=\"#\">GitHub</a></p></div></header>",
+      "css": ".ds-cab { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: end; padding: 56px 0 44px; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: var(--tinta, #121211); } .ds-cab-nombre { margin: 0; font-size: clamp(42px, 5.8vw, 86px); font-weight: 500; line-height: 0.96; letter-spacing: -0.035em; text-wrap: balance; } .ds-perfil { color: var(--gris, #6b6b66); } .ds-perfil p { margin: 0; } .ds-perfil .ds-rol { color: var(--tinta, #121211); font-weight: 500; } .ds-perfil .ds-acciones { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 22px; margin-top: 20px; color: var(--tinta, #121211); } .ds-cab-enlace { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness 0.2s cubic-bezier(0.22, 1, 0.36, 1); } .ds-cab-enlace:hover { text-decoration-thickness: 2px; } .ds-cab-enlace:focus-visible { outline: 2px solid var(--tinta, #121211); outline-offset: 3px; } @media (max-width: 900px) { .ds-cab { grid-template-columns: 1fr; gap: 22px; } } @media (max-width: 640px) { .ds-cab { padding: 28px 0 24px; gap: 16px; } .ds-cab-nombre { font-size: 38px; } }"
+    },
+    {
+      "name": "Escenario con captura",
+      "kind": "custom",
+      "refersTo": "escena",
+      "description": "Firma del sistema: la captura real a todo el ancho sobre un escenario gris de 3px, con filete de 1px, que sube y se asienta al entrar en pantalla (solo sin reduced motion).",
+      "html": "<figure class=\"ds-captura\"><a class=\"ds-escena\" href=\"#\"><span class=\"ds-escena-img\" role=\"img\" aria-label=\"Captura del sistema\"></span></a><figcaption>Portada del drop en tiendainvisible.cl</figcaption></figure>",
+      "css": ".ds-captura { margin: 0; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; } .ds-escena { display: flex; justify-content: center; padding: clamp(14px, 4.2vw, 60px); border-radius: 3px; background: var(--escena, #efefeb); text-decoration: none; } .ds-escena:focus-visible { outline: 2px solid var(--tinta, #121211); outline-offset: 3px; } .ds-escena-img { display: block; width: 100%; aspect-ratio: 1200 / 556; border-radius: 2px; background: var(--fondo, #fbfbf9); box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08); } .ds-captura figcaption { margin-top: 12px; font-size: 14px; line-height: 1.55; color: var(--gris, #6b6b66); } @keyframes ds-asentar { from { transform: translateY(min(36px, 2.5vw)) scale(0.98); } to { transform: none; } } @media (prefers-reduced-motion: no-preference) { @supports (animation-timeline: view()) { .ds-escena-img { animation: ds-asentar linear both; animation-timeline: view(); animation-range: entry 0% entry 70%; } } } @media (max-width: 640px) { .ds-escena { padding: 10px; } }"
+    },
+    {
+      "name": "Ficha de sistema",
+      "kind": "custom",
+      "refersTo": "ficha-titulo",
+      "description": "Dos columnas 5/7 bajo cada captura: nombre, qué resuelve, estado escrito y stack a la izquierda; cifra, texto y viñetas a la derecha.",
+      "html": "<div class=\"ds-ficha\"><div><h3 class=\"ds-ficha-titulo\">Tienda Invisible</h3><p class=\"ds-resuelve\">E-commerce de música y merch para un sello independiente</p><p class=\"ds-estado\">En producción</p><p class=\"ds-stack\">Next.js, TypeScript, PostgreSQL, Drizzle ORM, Vercel</p></div><div><p class=\"ds-cifra\">+100 clientes, envíos a todo Chile</p><p class=\"ds-texto\">Plataforma completa para vender ediciones limitadas directo al público: tienda pública, panel de administración para el equipo y vistas privadas para cada banda.</p><ul class=\"ds-puntos\"><li>Automatización de pagos, envíos, correos y agenda de retiros.</li><li>Cuentas claras con cada banda: cada artista ve sus ventas y lo que le corresponde.</li></ul></div></div>",
+      "css": ".ds-ficha { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: var(--tinta, #121211); } .ds-ficha p, .ds-ficha h3, .ds-ficha ul { margin: 0; } .ds-ficha .ds-ficha-titulo { font-size: clamp(28px, 2.9vw, 40px); font-weight: 500; line-height: 1.05; letter-spacing: -0.032em; } .ds-ficha .ds-resuelve { margin-top: 10px; max-width: 30ch; font-size: 18px; color: var(--gris, #6b6b66); } .ds-ficha .ds-estado { margin-top: 24px; font-size: 15px; font-weight: 500; } .ds-ficha .ds-stack { margin-top: 4px; max-width: 34ch; font-size: 15px; color: var(--gris, #6b6b66); } .ds-ficha .ds-cifra { margin-bottom: 18px; font-size: clamp(22px, 2vw, 27px); font-weight: 500; line-height: 1.2; letter-spacing: -0.02em; } .ds-ficha .ds-texto { max-width: 62ch; color: var(--texto, #383835); } .ds-ficha .ds-puntos { margin-top: 20px; padding-left: 1.1em; color: var(--texto, #383835); } .ds-puntos li { max-width: 62ch; padding-left: 4px; } .ds-puntos li + li { margin-top: 8px; } @media (max-width: 900px) { .ds-ficha { grid-template-columns: 1fr; gap: 28px; } }"
+    },
+    {
+      "name": "Recorrido en prosa",
+      "kind": "custom",
+      "refersTo": "texto-corrido",
+      "description": "El proceso de un sistema dicho en una frase, con el título en 500: reemplaza a los pasos numerados.",
+      "html": "<p class=\"ds-recorrido\"><span>Recorrido de un pedido:</span> pago, despacho o retiro, entrega y liquidación a la banda.</p>",
+      "css": ".ds-recorrido { margin: 0; max-width: 62ch; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: var(--texto, #383835); } .ds-recorrido span { color: var(--tinta, #121211); font-weight: 500; }"
+    },
+    {
+      "name": "Sección editorial",
+      "kind": "custom",
+      "refersTo": "bloque",
+      "description": "Filete de 1px arriba, 84px de aire y grilla 5/7 con el título fijo mientras se lee la columna derecha.",
+      "html": "<section class=\"ds-bloque\"><h2 class=\"ds-bloque-titulo\">Enfoque</h2><p class=\"ds-enfoque\">Mi enfoque está en los procesos: entender cómo funciona una operación, ordenarla y llevarla a sistemas simples de usar, tomando decisiones con datos concretos.</p></section>",
+      "css": ".ds-bloque { display: grid; grid-template-columns: 5fr 7fr; gap: 48px; padding: 84px 0; border-top: 1px solid var(--linea, #e3e3de); font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; color: var(--tinta, #121211); } .ds-bloque-titulo { margin: 0; align-self: start; position: sticky; top: 32px; font-size: clamp(24px, 2.3vw, 32px); font-weight: 500; line-height: 1.1; letter-spacing: -0.03em; } .ds-enfoque { margin: 0; font-size: clamp(22px, 2.15vw, 29px); line-height: 1.36; letter-spacing: -0.016em; text-wrap: pretty; } @media (max-width: 900px) { .ds-bloque { grid-template-columns: 1fr; gap: 24px; padding: 64px 0; } .ds-bloque-titulo { position: static; } }"
+    },
+    {
+      "name": "Lista de experiencia",
+      "kind": "custom",
+      "refersTo": "experiencia-item",
+      "description": "Lista sin marcadores separada por filetes: cargo y fecha a los extremos, organización y detalle debajo. Es una lista, no una tabla.",
+      "html": "<ol class=\"ds-exp\"><li><div class=\"ds-exp-cab\"><h3>Práctica Profesional I</h3><span class=\"ds-fecha\">Ene – Feb 2025</span></div><p class=\"ds-org\">Supermercados Trébol · Área de informática</p><p class=\"ds-detalle\">Herramienta en Python y SQL para cruzar los datos de las cajas de 40 sucursales y validar cada versión del nuevo sistema.</p></li><li><div class=\"ds-exp-cab\"><h3>Gestor Cultural</h3><span class=\"ds-fecha\">2022 – hoy</span></div><p class=\"ds-org\">Doble Cara Colectivo · Temuco – Santiago</p><p class=\"ds-detalle\">Organización de eventos y festivales, y gestión de alianzas con locales, artistas y organizaciones culturales.</p></li></ol>",
+      "css": ".ds-exp { margin: 0; padding: 0; list-style: none; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; font-size: 17px; line-height: 1.55; color: var(--tinta, #121211); } .ds-exp li { padding: 22px 0; border-top: 1px solid var(--linea, #e3e3de); } .ds-exp li:first-child { padding-top: 0; border-top: 0; } .ds-exp-cab { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 4px 16px; } .ds-exp h3 { margin: 0; font-size: 19px; font-weight: 500; letter-spacing: -0.01em; } .ds-fecha { font-size: 15px; color: var(--gris, #6b6b66); font-variant-numeric: tabular-nums; white-space: nowrap; } .ds-org { margin: 2px 0 0; font-size: 15px; color: var(--gris, #6b6b66); } .ds-detalle { margin: 8px 0 0; max-width: 62ch; color: var(--texto, #383835); }"
+    },
+    {
+      "name": "Grilla de habilidades",
+      "kind": "custom",
+      "refersTo": "habilidad-termino",
+      "description": "Lista de definiciones en dos columnas: término en 500 y tinta, descripción en grafito; una columna bajo 640px.",
+      "html": "<dl class=\"ds-hab\"><div><dt>Lenguajes</dt><dd>TypeScript, JavaScript, Python, SQL</dd></div><div><dt>Datos</dt><dd>PostgreSQL, MySQL, pandas, Drizzle ORM</dd></div><div><dt>Integraciones</dt><dd>APIs REST y webhooks: Mercado Pago, Shipit, Resend, Google Calendar</dd></div><div><dt>Idiomas</dt><dd>Español nativo · inglés avanzado</dd></div></dl>",
+      "css": ".ds-hab { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 40px; margin: 0; font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; font-size: 17px; line-height: 1.55; } .ds-hab dt { font-weight: 500; color: var(--tinta, #121211); } .ds-hab dd { margin: 0; color: var(--texto, #383835); } @media (max-width: 640px) { .ds-hab { grid-template-columns: 1fr; gap: 20px; } }"
+    },
+    {
+      "name": "Pie de contacto",
+      "kind": "custom",
+      "refersTo": "pie",
+      "description": "Cierre con filete arriba: la frase en display-footer, el correo grande subrayado y una fila de links pequeños en gris.",
+      "html": "<footer class=\"ds-pie\"><h2>Disponible para práctica profesional</h2><a class=\"ds-correo-grande\" href=\"#\">correo@dominio.cl</a><p class=\"ds-pie-links\"><a href=\"#\">GitHub</a><a href=\"#\">tiendainvisible.cl</a><span>Santiago, Chile</span></p></footer>",
+      "css": ".ds-pie { padding: 96px 0 64px; border-top: 1px solid var(--linea, #e3e3de); font-family: var(--host, \"Host Grotesk\"), ui-sans-serif, system-ui, sans-serif; line-height: 1.55; color: var(--tinta, #121211); } .ds-pie h2 { margin: 0; max-width: 13ch; font-size: clamp(38px, 5.4vw, 80px); font-weight: 500; line-height: 1; letter-spacing: -0.035em; } .ds-correo-grande { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness 0.2s cubic-bezier(0.22, 1, 0.36, 1); } .ds-correo-grande:hover { text-decoration-thickness: 2px; } .ds-correo-grande:focus-visible { outline: 2px solid var(--tinta, #121211); outline-offset: 3px; } .ds-correo-grande { display: inline-block; margin-top: 32px; font-size: clamp(22px, 2.4vw, 32px); font-weight: 500; letter-spacing: -0.02em; text-underline-offset: 7px; } .ds-pie-links { display: flex; flex-wrap: wrap; gap: 8px 24px; margin: 36px 0 0; font-size: 15px; color: var(--gris, #6b6b66); } .ds-pie-links a { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; transition: text-decoration-thickness 0.2s cubic-bezier(0.22, 1, 0.36, 1); } .ds-pie-links a:hover { text-decoration-thickness: 2px; } .ds-pie-links a:focus-visible { outline: 2px solid var(--tinta, #121211); outline-offset: 3px; }"
     }
   ],
   "narrative": {
-    "northStar": "La hoja de producción",
-    "overview": "El sistema es la planilla impresa que circula antes de un evento: una hoja blanca, tinta negra, filetes que separan filas y un destacador amarillo que alguien pasó a mano sobre lo que importa. Nada flota, nada se apila en tarjetas. La información se lee en columnas, como se lee un rider o una hoja de despacho, y cada fila se abre para mostrar su detalle en el mismo plano.\n\nLa densidad es de documento de trabajo, no de vitrina: texto a 17px, columnas fijas, cifras tabulares, títulos en Archivo angosto y en mayúsculas que se comportan como encabezados de planilla. La jerarquía sale del peso, del ancho de la letra y del grosor del filete, nunca del color ni de la profundidad. El color existe solo como un gesto: el amarillo marca el estado de cada sistema y la fila que está abierta.\n\nRechazos confirmados por el dueño: nada que parezca plantilla, nada que se lea como \"hecho con IA\", nada del vinilo de la versión anterior. La dirección elegida descarta además el hero con frase sobre una fila de tarjetas iguales.",
+    "northStar": "La evidencia en su escenario",
+    "overview": "Un sistema bien limpio y contemporáneo, construido para que un reclutador vea primero el trabajo y después lea. Lo único que ocupa espacio de verdad son las tres capturas reales: cada una va a todo el ancho sobre su propio escenario gris claro, casi cuadrado, y queda separada de él por un filete de un pixel. Todo lo demás es texto en blanco cálido y tinta casi negra, ordenado en dos columnas editoriales y separado por líneas finas.\n\nLa jerarquía sale de la escala y del peso, nunca del color: una sola familia, Host Grotesk, en 500 para lo que nombra y 400 para lo que explica, con títulos en tipo oración y espaciado cerrado. La densidad es holgada (120px entre sistemas, 84px entre secciones) y el texto corrido no pasa de 62 caracteres por línea. Las acciones son enlaces subrayados; no hay botones, tarjetas ni píldoras. El único movimiento es que cada captura sube un poco y se asienta sobre su escenario al entrar en pantalla.\n\nEl dueño rechazó explícitamente lo que \"acusa diseño IA\": el botón redondeado, el punto verde de \"en vivo\", los pasos numerados, las esquinas grandes y la sombra difusa. También descartó los mundos temáticos (la hoja de producción, el vinilo, los créditos de disco), la letra Archivo y las angostas en mayúsculas, el amarillo de destacador y el aspecto de planilla. Limpio no significa vacío: que no se vea pobre lo sostienen la escala del nombre y el tamaño de las capturas.",
     "keyCharacteristics": [
-      "Una hoja blanca con tinta casi negra; cero gradientes decorativos, cero sombras de elevación.",
-      "Filete grueso de 3px sobre cada encabezado de hoja; filetes de 1px entre filas.",
-      "Una sola familia, Archivo, con su eje de ancho (wdth) como herramienta de jerarquía.",
-      "Cifras tabulares en todo el documento.",
-      "Filas que se abren como `details`; el destacador pasa una vez sobre el estado al abrir."
+      "Captura real a todo el ancho sobre un escenario gris claro (3px), con filete de 1px en vez de sombra.",
+      "Blanco cálido y tinta casi negra de un solo matiz, sin color de acento.",
+      "Una familia, Host Grotesk, en dos pesos (500 y 400), títulos en tipo oración con espaciado negativo.",
+      "Dos columnas editoriales 5/7 separadas por filetes de 1px; texto corrido a 62ch.",
+      "Enlaces subrayados como única forma de acción.",
+      "Un solo gesto de movimiento, ligado al scroll y apagado con reduced motion."
     ],
     "rules": [
-      { "name": "The One Highlighter Rule", "body": "El amarillo destacador solo marca estado y fila abierta (y la selección del usuario). Si aparece en un tercer lugar, deja de significar algo.", "section": "colors" },
-      { "name": "The Ink Hierarchy Rule", "body": "Entre tinta y gris no hay tonos intermedios: el texto es principal (tinta) o secundario (gris). La jerarquía restante se hace con peso y ancho de letra.", "section": "colors" },
-      { "name": "The Width Axis Rule", "body": "El ancho de Archivo se angosta a medida que sube el rango: 72% para el display, 75% para secciones, 80% para nombres de fila y cargos, 85% para la cifra; el cuerpo queda a 100%. El código lo aplica con `font-stretch`, que mueve el eje `wdth`. No se usa ninguna otra familia para conseguir contraste.", "section": "typography" },
-      { "name": "The Tabular Rule", "body": "Todo el documento usa cifras tabulares (`font-variant-numeric: tabular-nums` en `body`), para que fechas y años alineen en columna como en una planilla.", "section": "typography" },
-      { "name": "The Same Sheet Rule", "body": "Abrir una fila no la levanta: el detalle se despliega en el mismo plano, entre los mismos filetes.", "section": "elevation" }
+      {
+        "name": "The No Accent Rule",
+        "body": "No hay color de acento. La jerarquía sale del tamaño, el peso y el paso entre tinta, grafito y gris; los enlaces son texto subrayado en tinta. Si una pantalla nueva parece pedir color, la respuesta es más escala o más aire, no un tono nuevo.",
+        "section": "colors"
+      },
+      {
+        "name": "The One Stage Rule",
+        "body": "El gris escenario existe solo detrás de las capturas. No se usa para tarjetas, bandas, fondos de sección, etiquetas ni estados de hover.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two Weights Rule",
+        "body": "Host Grotesk en 500 para todo lo que nombra (nombre, títulos, rol, estado, links, términos) y 400 para todo lo que explica. No hay 600 ni más, y no entra una segunda familia.",
+        "section": "typography"
+      },
+      {
+        "name": "The Sentence Case Rule",
+        "body": "Los títulos van en tipo oración con espaciado negativo, más cerrado cuanto más grande (de -0.01em a 19px hasta -0.035em en el display). Nunca mayúsculas espaciadas ni etiquetas sobre los títulos.",
+        "section": "typography"
+      },
+      {
+        "name": "The Five Seven Rule",
+        "body": "Toda sección de texto usa la misma grilla 5fr/7fr con 48px entre columnas: título a la izquierda, contenido a la derecha. Una sección nueva entra en esa grilla, no inventa otra.",
+        "section": "layout"
+      },
+      {
+        "name": "The Hairline Rule",
+        "body": "Lo que necesita borde recibe una línea de 1px (el filete de captura o el filete #e3e3de entre secciones), nunca una sombra con desenfoque ni un contorno grueso.",
+        "section": "elevation"
+      }
     ],
     "dos": [
-      "**Do** abrir cada hoja (cabecera, sección, pie) con el filete grueso de 3px en tinta y separar filas con filetes de 1px en `filete`.",
-      "**Do** construir jerarquía con el eje de ancho de Archivo (72%, 75%, 80%, 85%) y el peso 800, no con otra familia ni con color.",
-      "**Do** reservar el destacador para el estado de cada sistema y la fila abierta.",
-      "**Do** presentar sistemas y experiencias como filas de una tabla con columnas compartidas, que se abren en el mismo plano.",
-      "**Do** mantener las cifras tabulares y los textos corridos dentro de 52 a 62ch.",
-      "**Do** dejar toda animación detrás de `prefers-reduced-motion: no-preference`."
+      "Do mostrar cada sistema primero con su captura real a todo el ancho, sobre el escenario gris (#efefeb, 3px de radio, padding clamp(14px, 4.2vw, 60px)), antes que cualquier texto suyo.",
+      "Do separar la captura de su escenario con el filete de 1px (`0 0 0 1px rgb(0 0 0 / 0.08)`) y 2px de radio.",
+      "Do usar Host Grotesk en 500 para nombrar y 400 para explicar, con títulos en tipo oración y espaciado negativo.",
+      "Do resolver toda acción como enlace subrayado en tinta (1px, 4px de separación, 2px al pasar el cursor).",
+      "Do escribir el estado de un sistema en texto (\"En producción\", \"En uso en eventos\") y su proceso como una frase.",
+      "Do ordenar cada sección nueva en la grilla 5fr/7fr con 48px entre columnas y un filete de 1px arriba.",
+      "Do servir con `<picture>` un recorte propio para teléfono bajo 640px, en vez de achicar la captura de escritorio.",
+      "Do dejar quieto todo movimiento nuevo salvo bajo `prefers-reduced-motion: no-preference`."
     ],
     "donts": [
-      "**Don't** usar tarjetas, píldoras ni sombras de elevación; el lavado lateral del hover de fila no es una sombra para reutilizar.",
-      "**Don't** armar un hero con frase sobre una fila de tarjetas iguales.",
-      "**Don't** usar el destacador como fondo de bloque, botón o borde, ni en un tercer lugar del documento.",
-      "**Don't** agregar una segunda familia tipográfica ni redondear esquinas más allá del 1px del `mark`.",
-      "**Don't** traer de vuelta el vinilo ni cualquier recurso que haga ver el sitio como plantilla."
+      "Don't usar botones redondeados ni píldoras: el dueño los rechazó por \"MUY IA\".",
+      "Don't poner puntos verdes de \"en vivo\" ni indicadores de estado en color.",
+      "Don't mostrar procesos como pasos numerados en grilla ni en tarjetas.",
+      "Don't usar radios de más de 3px ni sombras con desenfoque.",
+      "Don't usar Archivo ni letras angostas en mayúsculas espaciadas, ni etiquetas sobre los títulos.",
+      "Don't usar amarillo ni ningún color de destacador.",
+      "Don't presentar los sistemas como filas de tabla con columnas de atributos (responsable, estado, stack, link): nada que parezca planilla.",
+      "Don't llevar el sitio a un mundo temático o a una metáfora (hoja de producción, vinilo, créditos de disco, fanzine).",
+      "Don't meter contenido en tarjetas ni usar el gris escenario fuera de las capturas.",
+      "Don't achicar las capturas ni el nombre para que se vea más limpio: el dueño rechazó que se vea pobre o vacío."
     ]
   }
 }
