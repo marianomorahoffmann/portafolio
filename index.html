@@ -48,11 +48,11 @@ header.top nav a:hover{text-decoration:underline}
 .links a{padding:8px 0;font-weight:500}
 
 .stage{grid-area:stage;position:sticky;top:80px;margin:0}
-.frame{position:relative;aspect-ratio:16/10}
-.frame figure{position:absolute;inset:0;margin:0;display:grid;align-content:start;justify-items:start;visibility:hidden}
+.frame{display:grid}
+.frame figure{grid-area:1/1;margin:0;visibility:hidden}
 .frame figure.on{visibility:visible;z-index:1}
-.frame img{max-height:100%;width:auto;border:1px solid var(--line);border-radius:3px}
-.cap{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-top:12px;font-size:16px;color:var(--soft)}
+.frame img{border:1px solid var(--line);border-radius:3px}
+.frame figcaption{display:flex;justify-content:space-between;gap:8px 16px;flex-wrap:wrap;margin-top:12px;font-size:16px;color:var(--soft)}
 @media(prefers-reduced-motion:no-preference){.frame figure.in{animation:fade .35s ease-out}@keyframes fade{from{opacity:0}to{opacity:1}}}
 
 section{padding-block:clamp(56px,8vw,104px);border-top:2px solid var(--ink)}
@@ -101,8 +101,7 @@ footer small{display:block;margin-top:clamp(40px,6vw,64px);font-size:15px;color:
 @media(max-width:900px){
  .hero{grid-template-columns:minmax(0,1fr);grid-template-areas:"intro" "stage" "index" "about"}
  .stage{position:static;margin-top:28px}
- .frame{aspect-ratio:auto}
- .frame figure{position:static;display:none}
+ .frame figure{display:none}
  .frame figure.on{display:grid}
  .cols,.split{grid-template-columns:minmax(0,1fr)}
  .job{grid-template-columns:minmax(0,1fr)}
@@ -152,11 +151,10 @@ footer small{display:block;margin-top:clamp(40px,6vw,64px);font-size:15px;color:
 
   <div class="stage">
    <div class="frame">
-    <figure id="f0" role="tabpanel" aria-labelledby="t0" class="on"><img src="img/tienda.jpg" alt="Portada de Tienda Invisible: cuenta regresiva del drop y grilla de vinilos, CD y poleras" width="1200" height="556"></figure>
-    <figure id="f1" role="tabpanel" aria-labelledby="t1"><img src="img/caja.jpg" alt="Caja Doblecara: historial de eventos de la cuenta de un sello, con fecha y número de ventas y montos ocultos" width="1200" height="556"></figure>
-    <figure id="f2" role="tabpanel" aria-labelledby="t2"><img src="img/sala.jpg" alt="Agenda de la sala de ensayo de Catedral Estudios: selector de días y horas disponibles" width="760" height="645"></figure>
+    <figure id="f0" role="tabpanel" aria-labelledby="t0" class="on"><img src="img/tienda.jpg" alt="Portada de Tienda Invisible: cuenta regresiva del drop y grilla de vinilos, CD y poleras" width="1200" height="556"><figcaption><span>Portada del drop en tiendainvisible.cl</span><a href="#tienda">Ver el caso</a></figcaption></figure>
+    <figure id="f1" role="tabpanel" aria-labelledby="t1"><img src="img/caja.jpg" alt="Caja Doblecara: historial de eventos de la cuenta de un sello, con fecha y número de ventas y montos ocultos" width="1200" height="556"><figcaption><span>Historial de eventos de un sello, con montos ocultos</span><a href="#caja">Ver el caso</a></figcaption></figure>
+    <figure id="f2" role="tabpanel" aria-labelledby="t2"><img src="img/sala.jpg" alt="Agenda de la sala de ensayo de Catedral Estudios: selector de días y horas disponibles" width="760" height="645"><figcaption><span>Selector de días y horas de la sala</span><a href="#agenda">Ver el caso</a></figcaption></figure>
    </div>
-   <div class="cap"><span id="capt">Portada del drop en tiendainvisible.cl</span><a id="capl" href="#tienda">Ver el caso</a></div>
   </div>
  </div>
 
@@ -266,15 +264,12 @@ footer small{display:block;margin-top:clamp(40px,6vw,64px);font-size:15px;color:
 {
  const tabs=[...document.querySelectorAll('.index [role=tab]')];
  const figs=[...document.querySelectorAll('.frame figure')];
- const caps=[['Portada del drop en tiendainvisible.cl','#tienda'],['Historial de eventos de un sello, con montos ocultos','#caja'],['Selector de días y horas de la sala','#agenda']];
- const capt=document.getElementById('capt'),capl=document.getElementById('capl');
  let cur=0;
  const show=(i,focus)=>{
   if(i!==cur){
    tabs.forEach((t,k)=>{t.setAttribute('aria-selected',k===i);t.tabIndex=k===i?0:-1});
    figs[cur].classList.remove('on','in');
    figs[i].classList.add('on','in');
-   capt.textContent=caps[i][0];capl.href=caps[i][1];
    cur=i;
   }
   if(focus)tabs[i].focus();
