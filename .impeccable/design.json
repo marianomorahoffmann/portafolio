@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-21T03:15:00Z",
+  "title": "Design System: Mariano Mora Hoffmann, portafolio",
+  "extensions": {
+    "colorMeta": {
+      "destacador": {
+        "role": "primary",
+        "displayName": "Amarillo destacador",
+        "canonical": "#ffd60a",
+        "tonalRamp": ["oklch(24% 0.05 92)", "oklch(35% 0.08 92)", "oklch(47% 0.11 92)", "oklch(59% 0.14 92)", "oklch(71% 0.16 92)", "oklch(81% 0.17 92)", "oklch(88.5% 0.18 92)", "oklch(95% 0.07 92)"]
+      },
+      "tinta": {
+        "role": "neutral",
+        "displayName": "Tinta",
+        "canonical": "#111111",
+        "tonalRamp": ["oklch(15% 0 0)", "oklch(17.8% 0 0)", "oklch(28% 0 0)", "oklch(40% 0 0)", "oklch(55% 0 0)", "oklch(70% 0 0)", "oklch(84% 0 0)", "oklch(95% 0 0)"]
+      },
+      "gris": {
+        "role": "neutral",
+        "displayName": "Gris lápiz",
+        "canonical": "#5f5f5b",
+        "tonalRamp": ["oklch(15% 0.004 106)", "oklch(26% 0.005 106)", "oklch(36% 0.006 106)", "oklch(46% 0.006 106)", "oklch(58% 0.006 106)", "oklch(70% 0.005 106)", "oklch(83% 0.004 106)", "oklch(95% 0.003 106)"]
+      },
+      "filete": {
+        "role": "neutral",
+        "displayName": "Filete",
+        "canonical": "#d6d6d2",
+        "tonalRamp": ["oklch(15% 0.003 106)", "oklch(28% 0.004 106)", "oklch(42% 0.005 106)", "oklch(56% 0.005 106)", "oklch(69% 0.005 106)", "oklch(80% 0.005 106)", "oklch(87.5% 0.005 106)", "oklch(95% 0.004 106)"]
+      },
+      "lavado": {
+        "role": "neutral",
+        "displayName": "Lavado",
+        "canonical": "#f5f5f2",
+        "tonalRamp": ["oklch(15% 0.003 106)", "oklch(28% 0.003 106)", "oklch(42% 0.004 106)", "oklch(56% 0.004 106)", "oklch(70% 0.004 106)", "oklch(83% 0.004 106)", "oklch(92% 0.004 106)", "oklch(96.9% 0.004 106)"]
+      },
+      "papel": {
+        "role": "neutral",
+        "displayName": "Papel",
+        "canonical": "#ffffff",
+        "tonalRamp": ["oklch(15% 0 0)", "oklch(27% 0 0)", "oklch(40% 0 0)", "oklch(53% 0 0)", "oklch(66% 0 0)", "oklch(79% 0 0)", "oklch(91% 0 0)", "oklch(100% 0 0)"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Nombre en la cabecera y llamado del pie. Mayúsculas, Archivo a ancho 72% (font-stretch sobre el eje wdth). Fijo en 40px bajo 640px." },
+      "headline": { "displayName": "Headline", "purpose": "Títulos de sección bajo el filete grueso. Mayúsculas, ancho 75%." },
+      "title": { "displayName": "Title", "purpose": "Nombre de cada sistema en su fila. Ancho 80%; recibe la franja de destacador cuando la fila está abierta." },
+      "title-sm": { "displayName": "Title small", "purpose": "Cargo en cada fila de experiencia. Ancho 80%." },
+      "figure": { "displayName": "Figure", "purpose": "Cifra destacada dentro de una fila abierta. Ancho 85%." },
+      "body": { "displayName": "Body", "purpose": "Todo el texto corrido, con cifras tabulares. 16px bajo 640px. Párrafos de 52 a 62ch." },
+      "caption": { "displayName": "Caption", "purpose": "Pies de captura y notas, en gris." },
+      "label": { "displayName": "Label", "purpose": "Encabezados de columna de las tablas." }
+    },
+    "fontAxes": [
+      { "family": "Archivo", "axis": "wdth", "range": "62% 125%", "usedValues": ["72%", "75%", "80%", "85%", "100%"], "appliedWith": "font-stretch", "purpose": "El ancho se angosta a medida que sube el rango jerárquico; el cuerpo queda a 100%." }
+    ],
+    "strokes": [
+      { "name": "filete-grueso", "value": "3px solid var(--tinta)", "purpose": "Abre cada hoja: sobre el nombre, la lista de datos, cada título de sección y el llamado del pie." },
+      { "name": "linea-encabezado", "value": "1px solid var(--tinta)", "purpose": "Bajo los encabezados de columna, sobre la lista de pasos y como marco de las capturas." },
+      { "name": "filete-fino", "value": "1px solid var(--filete)", "purpose": "Entre filas, datos, pasos, experiencias y habilidades." }
+    ],
+    "shadows": [
+      { "name": "lavado-lateral", "value": "-10px 0 0 #f5f5f2, 10px 0 0 #f5f5f2", "purpose": "No es elevación: estira 10px por lado el fondo de hover de la fila de sistema. El sistema es plano." }
+    ],
+    "motion": [
+      { "name": "destacar", "value": "0.55s cubic-bezier(0.22, 1, 0.36, 1) both", "purpose": "El destacador del estado crece de 0% a 100% de ancho una vez al abrir una fila." },
+      { "name": "signo", "value": "transform 0.25s ease-out", "purpose": "La barra vertical del más rota a horizontal al abrir." },
+      { "name": "despliegue", "value": "height 0.35s ease-out, content-visibility 0.35s allow-discrete", "purpose": "Altura del contenido de la fila, solo donde existe interpolate-size." },
+      { "name": "guardia", "value": "@media (prefers-reduced-motion: no-preference)", "purpose": "Toda animación vive detrás de esta consulta." }
+    ],
+    "breakpoints": [
+      { "name": "tablet", "value": "960px", "purpose": "Cabecera a una columna; sin encabezado de columnas; celdas del summary apiladas con etiqueta propia; fila abierta y experiencia a una columna." },
+      { "name": "mobile", "value": "640px", "purpose": "Summary corrido (nombre, qué resuelve, estado · desde año); stack dentro de la fila abierta; enfoque al final de la tabla; habilidades a una columna; cuerpo a 16px." }
+    ]
+  },
+  "components": [
+    {
+      "name": "Fila de sistema",
+      "kind": "custom",
+      "refersTo": "row-summary",
+      "description": "Fila de planilla que se abre en el lugar: nombre, qué resuelve, stack, estado, año y signo más/menos. Una sola abierta a la vez.",
+      "html": "<details class=\"ds-fila\" name=\"ds-sistema\" open><summary><span class=\"ds-nom\">Tienda Invisible</span><span>E-commerce de música y merch</span><span>Next.js, TypeScript, PostgreSQL</span><span><mark class=\"ds-mark\">En producción</mark></span><span class=\"ds-num\">2026</span><span class=\"ds-sig\" aria-hidden=\"true\"></span></summary><div class=\"ds-abierto\"><p>Detalle del sistema, su proceso y sus links.</p></div></details><details class=\"ds-fila\" name=\"ds-sistema\"><summary><span class=\"ds-nom\">Caja Doblecara</span><span>Punto de venta sin señal</span><span>JavaScript, PWA</span><span><mark class=\"ds-mark\">En uso en eventos</mark></span><span class=\"ds-num\">2026</span><span class=\"ds-sig\" aria-hidden=\"true\"></span></summary><div class=\"ds-abierto\"><p>Detalle del sistema.</p></div></details>",
+      "css": ".ds-fila { border-bottom: 1px solid var(--filete, #d6d6d2); font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-fila summary { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,2fr) minmax(0,1.7fr) minmax(0,1fr) minmax(0,0.5fr) 28px; gap: 20px; align-items: baseline; padding: 16px 0; cursor: pointer; list-style: none; } .ds-fila summary::-webkit-details-marker { display: none; } .ds-fila summary:hover { background: #f5f5f2; box-shadow: -10px 0 0 #f5f5f2, 10px 0 0 #f5f5f2; } .ds-fila summary:focus-visible { outline: 2px solid var(--tinta, #111111); outline-offset: 2px; } .ds-nom { font-size: clamp(24px, 2.4vw, 32px); font-weight: 800; font-stretch: 80%; line-height: 1.08; justify-self: start; } .ds-fila summary:hover .ds-nom { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 5px; } .ds-fila[open] .ds-nom { background: linear-gradient(var(--destacador, #ffd60a), var(--destacador, #ffd60a)) no-repeat 0 62% / 100% 52%; } .ds-mark { background: linear-gradient(var(--destacador, #ffd60a), var(--destacador, #ffd60a)) no-repeat 0 0 / 100% 100%; color: var(--tinta, #111111); padding: 1px 5px; margin: 0 -2px; border-radius: 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; } .ds-sig { position: relative; width: 18px; height: 18px; align-self: center; justify-self: end; } .ds-sig::before, .ds-sig::after { content: \"\"; position: absolute; left: 0; top: 8px; width: 18px; height: 2px; background: var(--tinta, #111111); } .ds-sig::after { transform: rotate(90deg); } .ds-fila[open] .ds-sig::after { transform: rotate(0deg); } .ds-abierto { padding: 4px 0 36px; max-width: 62ch; } @media (prefers-reduced-motion: no-preference) { .ds-fila[open] .ds-mark { animation: ds-destacar 0.55s cubic-bezier(0.22, 1, 0.36, 1) both; } .ds-sig::after { transition: transform 0.25s ease-out; } @keyframes ds-destacar { from { background-size: 0% 100%; } to { background-size: 100% 100%; } } }"
+    },
+    {
+      "name": "Marca de estado",
+      "kind": "chip",
+      "refersTo": "status-mark",
+      "description": "Destacador sobre el estado de un sistema. Único uso del amarillo fuera de la fila abierta.",
+      "html": "<p class=\"ds-estado\"><mark class=\"ds-mark\">En producción</mark></p>",
+      "css": ".ds-estado { margin: 0; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); } .ds-mark { background: linear-gradient(var(--destacador, #ffd60a), var(--destacador, #ffd60a)) no-repeat 0 0 / 100% 100%; color: var(--tinta, #111111); padding: 1px 5px; margin: 0 -2px; border-radius: 1px; box-decoration-break: clone; -webkit-box-decoration-break: clone; }"
+    },
+    {
+      "name": "Encabezado de hoja",
+      "kind": "custom",
+      "refersTo": "section-title",
+      "description": "Filete grueso de 3px y título de sección en mayúsculas angostas, con bajada gris opcional en línea base.",
+      "html": "<div class=\"ds-titulo\"><h2>Sistemas</h2><p>Tres sistemas en uso real, diseñados desde cero a partir de cómo trabaja cada equipo.</p></div>",
+      "css": ".ds-titulo { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 6px 24px; border-top: 3px solid var(--tinta, #111111); padding-top: 12px; margin-bottom: 18px; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); } .ds-titulo h2 { margin: 0; font-size: clamp(32px, 4vw, 52px); font-weight: 800; font-stretch: 75%; line-height: 1.02; text-transform: uppercase; } .ds-titulo p { margin: 0; color: var(--gris, #5f5f5b); max-width: 52ch; }"
+    },
+    {
+      "name": "Cabecera con lista de datos",
+      "kind": "custom",
+      "refersTo": "sheet-name",
+      "description": "Nombre en display angosto bajo filete grueso, y a la derecha la lista de datos etiqueta/valor con filetes finos.",
+      "html": "<header class=\"ds-cab\"><h1>Mariano Mora Hoffmann</h1><dl class=\"ds-datos\"><div><dt>Rol</dt><dd>Desarrollador full stack</dd></div><div><dt>Busca</dt><dd>Práctica profesional</dd></div><div><dt>Contacto</dt><dd><a class=\"ds-link\" href=\"#\">correo</a></dd></div></dl></header>",
+      "css": ".ds-cab { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 20px clamp(24px, 5vw, 80px); align-items: start; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-cab h1 { margin: 0; font-size: clamp(40px, 5.6vw, 84px); font-weight: 800; font-stretch: 72%; text-transform: uppercase; letter-spacing: -0.01em; line-height: 0.9; border-top: 3px solid var(--tinta, #111111); padding-top: 14px; } .ds-datos { margin: 0; border-top: 3px solid var(--tinta, #111111); } .ds-datos div { display: grid; grid-template-columns: 6.5em minmax(0, 1fr); gap: 12px; padding: 7px 0; border-bottom: 1px solid var(--filete, #d6d6d2); } .ds-datos dt { font-weight: 700; } .ds-datos dd { margin: 0; } .ds-link { color: inherit; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; } .ds-link:hover { text-decoration-thickness: 2px; } .ds-link:focus-visible { outline: 2px solid var(--tinta, #111111); outline-offset: 3px; } @media (max-width: 960px) { .ds-cab { grid-template-columns: minmax(0, 1fr); } }"
+    },
+    {
+      "name": "Encabezado de columnas",
+      "kind": "custom",
+      "refersTo": "column-header",
+      "description": "Etiquetas de columna a 14px/700 sobre la grilla de la tabla, con línea de tinta debajo. Se oculta bajo 960px.",
+      "html": "<div class=\"ds-cols\" aria-hidden=\"true\"><span>Sistema</span><span>Qué resuelve</span><span>Stack</span><span>Estado</span><span>Desde</span><span></span></div>",
+      "css": ".ds-cols { display: grid; grid-template-columns: minmax(0,1.5fr) minmax(0,2fr) minmax(0,1.7fr) minmax(0,1fr) minmax(0,0.5fr) 28px; gap: 20px; padding: 8px 0; border-bottom: 1px solid var(--tinta, #111111); font: 700 14px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); }"
+    },
+    {
+      "name": "Lista de pasos",
+      "kind": "custom",
+      "refersTo": "step-row",
+      "description": "Recorrido numerado del proceso dentro de una fila abierta.",
+      "html": "<ol class=\"ds-pasos\"><li>Elige día y horas</li><li>Recibe la confirmación</li><li>El estudio lo ve en su calendario</li></ol>",
+      "css": ".ds-pasos { list-style: none; counter-reset: ds-paso; margin: 0; padding: 0; border-top: 1px solid var(--tinta, #111111); font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-pasos li { counter-increment: ds-paso; display: grid; grid-template-columns: 2em minmax(0, 1fr); padding: 6px 0; border-bottom: 1px solid var(--filete, #d6d6d2); } .ds-pasos li::before { content: counter(ds-paso); font-weight: 700; }"
+    },
+    {
+      "name": "Fila de experiencia",
+      "kind": "custom",
+      "refersTo": "experience-row",
+      "description": "Fecha, cargo con organización en gris, y detalle, en tres columnas con filete fino.",
+      "html": "<div class=\"ds-job\"><p>2026 – hoy</p><div><h3>Administrador y Desarrollador</h3><p class=\"ds-org\">Tienda Invisible · Santiago</p></div><p>Desarrollo y operación de la tienda, del diseño de procesos a los despachos.</p></div>",
+      "css": ".ds-job { display: grid; grid-template-columns: 9em minmax(0, 1fr) minmax(0, 1.4fr); gap: 4px 32px; padding: 16px 0; border-bottom: 1px solid var(--filete, #d6d6d2); font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); font-variant-numeric: tabular-nums; } .ds-job p, .ds-job h3 { margin: 0; } .ds-job h3 { font-size: 22px; font-weight: 800; font-stretch: 80%; line-height: 1.15; } .ds-org { color: var(--gris, #5f5f5b); } @media (max-width: 960px) { .ds-job { grid-template-columns: minmax(0, 1fr); } }"
+    },
+    {
+      "name": "Fila de links",
+      "kind": "nav",
+      "refersTo": "text-link",
+      "description": "Links de texto a 700 con subrayado de 1px que engrosa a 2px en hover; área vertical de 8px.",
+      "html": "<p class=\"ds-links\"><a href=\"#\">Ver sitio</a><a href=\"#\">Código en GitHub</a><span>Santiago, Chile</span></p>",
+      "css": ".ds-links { display: flex; flex-wrap: wrap; gap: 4px 22px; margin: 0; font: 400 17px/1.5 var(--archivo, Archivo), system-ui, sans-serif; color: var(--tinta, #111111); } .ds-links a { color: inherit; font-weight: 700; padding: 8px 0; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 3px; } .ds-links a:hover { text-decoration-thickness: 2px; } .ds-links a:focus-visible { outline: 2px solid var(--tinta, #111111); outline-offset: 3px; } .ds-links span { padding: 8px 0; color: var(--gris, #5f5f5b); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "La hoja de producción",
+    "overview": "El sistema es la planilla impresa que circula antes de un evento: una hoja blanca, tinta negra, filetes que separan filas y un destacador amarillo que alguien pasó a mano sobre lo que importa. Nada flota, nada se apila en tarjetas. La información se lee en columnas, como se lee un rider o una hoja de despacho, y cada fila se abre para mostrar su detalle en el mismo plano.\n\nLa densidad es de documento de trabajo, no de vitrina: texto a 17px, columnas fijas, cifras tabulares, títulos en Archivo angosto y en mayúsculas que se comportan como encabezados de planilla. La jerarquía sale del peso, del ancho de la letra y del grosor del filete, nunca del color ni de la profundidad. El color existe solo como un gesto: el amarillo marca el estado de cada sistema y la fila que está abierta.\n\nRechazos confirmados por el dueño: nada que parezca plantilla, nada que se lea como \"hecho con IA\", nada del vinilo de la versión anterior. La dirección elegida descarta además el hero con frase sobre una fila de tarjetas iguales.",
+    "keyCharacteristics": [
+      "Una hoja blanca con tinta casi negra; cero gradientes decorativos, cero sombras de elevación.",
+      "Filete grueso de 3px sobre cada encabezado de hoja; filetes de 1px entre filas.",
+      "Una sola familia, Archivo, con su eje de ancho (wdth) como herramienta de jerarquía.",
+      "Cifras tabulares en todo el documento.",
+      "Filas que se abren como `details`; el destacador pasa una vez sobre el estado al abrir."
+    ],
+    "rules": [
+      { "name": "The One Highlighter Rule", "body": "El amarillo destacador solo marca estado y fila abierta (y la selección del usuario). Si aparece en un tercer lugar, deja de significar algo.", "section": "colors" },
+      { "name": "The Ink Hierarchy Rule", "body": "Entre tinta y gris no hay tonos intermedios: el texto es principal (tinta) o secundario (gris). La jerarquía restante se hace con peso y ancho de letra.", "section": "colors" },
+      { "name": "The Width Axis Rule", "body": "El ancho de Archivo se angosta a medida que sube el rango: 72% para el display, 75% para secciones, 80% para nombres de fila y cargos, 85% para la cifra; el cuerpo queda a 100%. El código lo aplica con `font-stretch`, que mueve el eje `wdth`. No se usa ninguna otra familia para conseguir contraste.", "section": "typography" },
+      { "name": "The Tabular Rule", "body": "Todo el documento usa cifras tabulares (`font-variant-numeric: tabular-nums` en `body`), para que fechas y años alineen en columna como en una planilla.", "section": "typography" },
+      { "name": "The Same Sheet Rule", "body": "Abrir una fila no la levanta: el detalle se despliega en el mismo plano, entre los mismos filetes.", "section": "elevation" }
+    ],
+    "dos": [
+      "**Do** abrir cada hoja (cabecera, sección, pie) con el filete grueso de 3px en tinta y separar filas con filetes de 1px en `filete`.",
+      "**Do** construir jerarquía con el eje de ancho de Archivo (72%, 75%, 80%, 85%) y el peso 800, no con otra familia ni con color.",
+      "**Do** reservar el destacador para el estado de cada sistema y la fila abierta.",
+      "**Do** presentar sistemas y experiencias como filas de una tabla con columnas compartidas, que se abren en el mismo plano.",
+      "**Do** mantener las cifras tabulares y los textos corridos dentro de 52 a 62ch.",
+      "**Do** dejar toda animación detrás de `prefers-reduced-motion: no-preference`."
+    ],
+    "donts": [
+      "**Don't** usar tarjetas, píldoras ni sombras de elevación; el lavado lateral del hover de fila no es una sombra para reutilizar.",
+      "**Don't** armar un hero con frase sobre una fila de tarjetas iguales.",
+      "**Don't** usar el destacador como fondo de bloque, botón o borde, ni en un tercer lugar del documento.",
+      "**Don't** agregar una segunda familia tipográfica ni redondear esquinas más allá del 1px del `mark`.",
+      "**Don't** traer de vuelta el vinilo ni cualquier recurso que haga ver el sitio como plantilla."
+    ]
+  }
+}

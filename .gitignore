@@ -1,3 +1,10 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
 .impeccable/config.local.json
 .impeccable/review/
 .impeccable/mocks/
+.impeccable/round/
+.impeccable/sketch/
