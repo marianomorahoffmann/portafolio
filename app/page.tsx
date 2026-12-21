@@ -1,4 +1,33 @@
-import { contacto, experiencia, habilidades, sistemas } from "./data";
+import { contacto, experiencia, habilidades, sistemas, type Sistema } from "./data";
+
+// "Pago", "Despacho o retiro", "Entrega" → "pago, despacho o retiro y entrega"
+const enFrase = (pasos: string[]) => {
+  const p = pasos.map((x) => x.charAt(0).toLowerCase() + x.slice(1));
+  return p.length > 1 ? `${p.slice(0, -1).join(", ")} y ${p[p.length - 1]}` : p[0];
+};
+
+function Captura({ s }: { s: Sistema }) {
+  const sitio = s.links.find((l) => l.label !== "Ver código");
+  const clase = s.captura.h > s.captura.w * 0.7 ? "escena vertical" : "escena";
+  const imagen = (
+    <picture>
+      <source media="(max-width: 640px)" srcSet={s.captura.movil.src} width={s.captura.movil.w} height={s.captura.movil.h} />
+      <img src={s.captura.src} alt={s.captura.alt} width={s.captura.w} height={s.captura.h} />
+    </picture>
+  );
+  return (
+    <figure className="captura">
+      {sitio ? (
+        <a className={clase} href={sitio.href}>
+          {imagen}
+        </a>
+      ) : (
+        <div className={clase}>{imagen}</div>
+      )}
+      <figcaption>{s.captura.pie}</figcaption>
+    </figure>
+  );
+}
 
 export default function Page() {
   return (
@@ -10,7 +39,7 @@ export default function Page() {
           <p>Ingeniería Civil en Computación, Universidad de Chile, 5° año</p>
           <p>Busco práctica profesional en desarrollo de software o análisis de datos.</p>
           <p className="acciones">
-            <a className="boton" href={`mailto:${contacto.correo}`}>
+            <a className="correo" href={`mailto:${contacto.correo}`}>
               {contacto.correo}
             </a>
             <a href={contacto.github}>GitHub</a>
@@ -22,34 +51,14 @@ export default function Page() {
         <h2 className="oculto">Sistemas</h2>
         {sistemas.map((s) => (
           <article key={s.id} id={s.id} className="sistema" aria-labelledby={`t-${s.id}`}>
-            <figure className="captura">
-              <div className={s.captura.h > s.captura.w * 0.7 ? "escena vertical" : "escena"}>
-                <img src={s.captura.src} alt={s.captura.alt} width={s.captura.w} height={s.captura.h} />
-              </div>
-              <figcaption>{s.captura.pie}</figcaption>
-            </figure>
+            <Captura s={s} />
 
             <div className="ficha">
               <div className="ficha-cab">
                 <h3 id={`t-${s.id}`}>{s.nombre}</h3>
                 <p className="resuelve">{s.resuelve}</p>
-                <dl className="meta">
-                  <div>
-                    <dt>Estado</dt>
-                    <dd>
-                      <span className="vivo" aria-hidden="true" />
-                      {s.estado}
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Desde</dt>
-                    <dd>{s.desde}</dd>
-                  </div>
-                  <div>
-                    <dt>Stack</dt>
-                    <dd>{s.stack}</dd>
-                  </div>
-                </dl>
+                <p className="estado">{s.estado}</p>
+                <p className="stack">{s.stack}</p>
               </div>
 
               <div className="ficha-cuerpo">
@@ -60,15 +69,9 @@ export default function Page() {
                     <li key={p}>{p}</li>
                   ))}
                 </ul>
-                <h4>{s.recorrido.titulo}</h4>
-                <ol className="pasos">
-                  {s.recorrido.pasos.map((p, j) => (
-                    <li key={p}>
-                      <span className="n">{j + 1}</span>
-                      {p}
-                    </li>
-                  ))}
-                </ol>
+                <p className="recorrido">
+                  <span>{s.recorrido.titulo}:</span> {enFrase(s.recorrido.pasos)}.
+                </p>
                 <p className="links">
                   {s.links.map((l) => (
                     <a key={l.href} href={l.href}>
@@ -83,16 +86,11 @@ export default function Page() {
 
         <section className="bloque" aria-labelledby="h-enfoque">
           <h2 id="h-enfoque">Enfoque</h2>
-          <div>
-            <p className="enfoque">
-              Mi enfoque está en los procesos: entender cómo funciona una operación, ordenarla y llevarla a sistemas
-              simples de usar, tomando decisiones con datos concretos. Lo aplico tanto en el software como en la gestión
-              cultural, de donde vengo.
-            </p>
-            <p className="enfoque-nota">
-              Tres sistemas en uso real, diseñados desde cero a partir de cómo trabaja cada equipo.
-            </p>
-          </div>
+          <p className="enfoque">
+            Mi enfoque está en los procesos: entender cómo funciona una operación, ordenarla y llevarla a sistemas simples
+            de usar, tomando decisiones con datos concretos. Lo aplico tanto en el software como en la gestión cultural, de
+            donde vengo.
+          </p>
         </section>
 
         <section className="bloque" aria-labelledby="h-exp">

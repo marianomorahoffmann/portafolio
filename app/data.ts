@@ -14,7 +14,7 @@ export type Sistema = {
   stack: string;
   estado: string;
   desde: string;
-  captura: { src: string; alt: string; w: number; h: number; pie: string };
+  captura: { src: string; alt: string; w: number; h: number; pie: string; movil: { src: string; w: number; h: number } };
   texto: string;
   puntos: string[];
   recorrido: { titulo: string; pasos: string[] };
@@ -37,6 +37,7 @@ export const sistemas: Sistema[] = [
       w: 1200,
       h: 556,
       pie: "Portada del drop en tiendainvisible.cl",
+      movil: { src: img("tienda-m.jpg"), w: 390, h: 560 },
     },
     texto:
       "Plataforma completa para vender ediciones limitadas directo al público: tienda pública, panel de administración para el equipo y vistas privadas para cada banda. Sostuvo la preventa de un vinilo numerado y un drop navideño con productos de 9 bandas.",
@@ -68,6 +69,7 @@ export const sistemas: Sistema[] = [
       w: 1200,
       h: 556,
       pie: "Historial de eventos de un sello, con los montos ocultos",
+      movil: { src: img("caja-m.jpg"), w: 855, h: 461 },
     },
     texto:
       "Punto de venta web para que sellos independientes vendan su merch en eventos, cada uno con su propia cuenta. Permite llevar el inventario, cobrar y cuadrar la caja de cada evento, incluso cuando se cae la señal.",
@@ -94,6 +96,7 @@ export const sistemas: Sistema[] = [
       w: 760,
       h: 645,
       pie: "Selector de días y horas de la sala",
+      movil: { src: img("sala-m.jpg"), w: 390, h: 560 },
     },
     texto:
       "Página pública donde las bandas eligen día y horas, reciben la confirmación por correo y pueden cancelar desde su link, mientras el estudio sigue trabajando desde su propio Google Calendar y ve quién ensaya cada día.",

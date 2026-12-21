@@ -53,7 +53,6 @@ a:hover {
 a:focus-visible {
   outline: 2px solid var(--tinta);
   outline-offset: 3px;
-  border-radius: 4px;
 }
 
 h1,
@@ -98,7 +97,7 @@ figure {
   font-size: clamp(42px, 5.8vw, 86px);
   font-weight: 500;
   line-height: 0.96;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
   text-wrap: balance;
 }
 
@@ -120,21 +119,14 @@ figure {
   color: var(--tinta);
 }
 
-.boton {
-  display: inline-flex;
-  align-items: center;
-  min-height: 44px;
-  padding: 0 20px;
-  border-radius: 999px;
-  background: var(--tinta);
-  color: var(--fondo);
+.correo {
+  font-size: 18px;
   font-weight: 500;
-  text-decoration: none;
-  transition: background-color 0.2s var(--suave);
+  text-decoration-thickness: 2px;
 }
 
-.boton:hover {
-  background: #33332f;
+.correo:hover {
+  text-decoration-thickness: 3px;
 }
 
 /* Sistemas */
@@ -147,18 +139,21 @@ figure {
   display: flex;
   justify-content: center;
   padding: clamp(14px, 4.2vw, 60px);
-  border-radius: 22px;
+  border-radius: 3px;
   background: var(--escena);
+  text-decoration: none;
+}
+
+.escena picture {
+  display: contents;
 }
 
 .escena img {
   display: block;
   width: 100%;
   height: auto;
-  border-radius: 10px;
-  box-shadow:
-    0 1px 2px rgb(0 0 0 / 0.06),
-    0 18px 40px -18px rgb(0 0 0 / 0.22);
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px rgb(0 0 0 / 0.08);
 }
 
 .escena.vertical img {
@@ -192,32 +187,17 @@ figure {
   max-width: 30ch;
 }
 
-.meta {
-  margin-top: 28px;
+.estado {
+  margin-top: 24px;
   font-size: 15px;
+  font-weight: 500;
 }
 
-.meta div {
-  display: grid;
-  grid-template-columns: 76px 1fr;
-  gap: 12px;
-  padding: 11px 0;
-  border-top: 1px solid var(--linea);
-}
-
-.meta dt {
+.stack {
+  margin-top: 4px;
+  font-size: 15px;
   color: var(--gris);
-}
-
-.vivo {
-  display: inline-block;
-  width: 7px;
-  height: 7px;
-  margin: 0 9px 2px 1px;
-  border-radius: 50%;
-  background: var(--vivo);
-  box-shadow: 0 0 0 3px rgb(31 154 87 / 0.16);
-  vertical-align: middle;
+  max-width: 34ch;
 }
 
 .cifra {
@@ -235,60 +215,28 @@ figure {
 
 .puntos {
   margin-top: 20px;
-  padding: 0;
-  list-style: none;
+  padding-left: 1.1em;
   color: var(--texto);
 }
 
 .puntos li {
-  position: relative;
   max-width: 62ch;
-  padding-left: 22px;
+  padding-left: 4px;
 }
 
 .puntos li + li {
-  margin-top: 10px;
+  margin-top: 8px;
 }
 
-.puntos li::before {
-  content: "";
-  position: absolute;
-  left: 2px;
-  top: 0.78em;
-  width: 9px;
-  height: 1px;
-  background: var(--gris);
+.recorrido {
+  margin-top: 24px;
+  max-width: 62ch;
+  color: var(--texto);
 }
 
-.ficha h4 {
-  margin-top: 36px;
-  font-size: 15px;
+.recorrido span {
+  color: var(--tinta);
   font-weight: 500;
-  color: var(--gris);
-}
-
-.pasos {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 14px;
-  margin-top: 12px;
-  padding: 0;
-  list-style: none;
-  font-size: 15px;
-  line-height: 1.35;
-}
-
-.pasos li {
-  padding-top: 12px;
-  border-top: 1px solid var(--tinta);
-}
-
-.pasos .n {
-  display: block;
-  margin-bottom: 4px;
-  font-size: 13px;
-  color: var(--gris);
-  font-variant-numeric: tabular-nums;
 }
 
 .links {
@@ -324,11 +272,6 @@ figure {
   line-height: 1.36;
   letter-spacing: -0.016em;
   text-wrap: pretty;
-}
-
-.enfoque-nota {
-  margin-top: 20px;
-  color: var(--gris);
 }
 
 .exp {
@@ -379,17 +322,10 @@ figure {
   color: var(--texto);
 }
 
-.hab div {
+.hab {
   display: grid;
-  grid-template-columns: 150px 1fr;
-  gap: 16px;
-  padding: 14px 0;
-  border-top: 1px solid var(--linea);
-}
-
-.hab div:first-child {
-  padding-top: 0;
-  border-top: 0;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px 40px;
 }
 
 .hab dt {
@@ -412,7 +348,7 @@ figure {
   font-size: clamp(38px, 5.4vw, 80px);
   font-weight: 500;
   line-height: 1;
-  letter-spacing: -0.045em;
+  letter-spacing: -0.035em;
 }
 
 .correo-grande {
@@ -437,7 +373,7 @@ figure {
 
 @keyframes asentar {
   from {
-    transform: translateY(36px) scale(0.98);
+    transform: translateY(min(36px, 2.5vw)) scale(0.98);
   }
   to {
     transform: none;
@@ -494,7 +430,7 @@ figure {
   }
 
   .acciones {
-    margin-top: 16px;
+    margin-top: 14px;
   }
 
   .sistema {
@@ -502,24 +438,20 @@ figure {
   }
 
   .escena {
-    border-radius: 14px;
+    padding: 10px;
   }
 
-  .escena img {
-    border-radius: 6px;
+  .escena.vertical img {
+    max-width: none;
   }
 
   .ficha {
     margin-top: 28px;
   }
 
-  .pasos {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    row-gap: 18px;
-  }
 
-  .hab div {
+  .hab {
     grid-template-columns: 1fr;
-    gap: 2px;
+    gap: 20px;
   }
 }
