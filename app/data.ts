@@ -52,7 +52,7 @@ export const sistemas: Sistema[] = [
     cifra: "+100 clientes, envíos a todo Chile",
     links: [
       { label: "Visitar tiendainvisible.cl", href: "https://tiendainvisible.cl" },
-      { label: "Ver código", href: "https://github.com/marianomorahoffmann/tienda-invisible" },
+      { label: "Ver código", href: "https://github.com/marianomorahoffmann/tienda-invisible-codigo" },
     ],
   },
   {
@@ -104,7 +104,7 @@ export const sistemas: Sistema[] = [
     },
     links: [
       { label: "Ver la agenda", href: "https://tiendainvisible.cl/sala" },
-      { label: "Ver código", href: "https://github.com/marianomorahoffmann/tienda-invisible" },
+      { label: "Ver código", href: "https://github.com/marianomorahoffmann/tienda-invisible-codigo" },
     ],
   },
 ];

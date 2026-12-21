@@ -1,5 +1,5 @@
 ---
-version: 1
+version: 2
 slug: "app-page-tsx"
 primary_target: "app/page.tsx"
 related_targets: []
@@ -7,18 +7,18 @@ related_targets: []
 
 # Portada del portafolio
 
-Modo: experience. Público: reclutadores de práctica en software o datos que revisan en minutos y deciden si llaman a entrevista. Tarea: entender quién es, qué sistemas construyó, en qué estado están y cómo contactarlo. Evidencia: tres capturas reales, sitio en producción, CV. Restricciones: minimalista y moderno, que no parezca plantilla, nada de vinilo; Next.js con export estático para GitHub Pages.
+Modo: experience. Público: reclutadores de práctica en software o datos que revisan en minutos y deciden si llaman a entrevista. Tarea: entender quién es, qué sistemas construyó, en qué estado están y cómo contactarlo. Evidencia: tres capturas reales, sitios en producción, código público, CV. Restricciones: bien limpio, moderno y contemporáneo; nada temático; sin planilla, sin amarillo, sin Archivo; que no se vea pobre; Next.js con export estático para GitHub Pages.
 
 ## Direction contract
 
-THESIS: El portafolio es la hoja de producción de un evento: cada sistema es una fila con qué resuelve, stack, estado y fecha, y se abre para ver su captura y su proceso. Rechaza el hero con frase sobre una fila de tarjetas iguales.
+THESIS: Los tres sistemas en producción son lo primero y lo más grande de la página: cada uno se muestra como una captura amplia sobre su propio escenario gris claro, con su ficha debajo. Rechaza el hero con frase sobre tarjetas iguales y la tabla de filas.
 
-OWN-WORLD: Hoja blanca, tinta negra, filete grueso de 3px arriba de cada hoja y filetes finos entre filas; el amarillo de destacador #ffd60a marca solo el estado y la fila abierta. Una sola familia (Archivo, con ancho angosto para títulos) y cifras tabulares. Sin tarjetas, sin sombras, sin píldoras.
+OWN-WORLD: Blanco cálido casi puro, tinta casi negra, un gris para lo secundario y un gris muy claro como escenario de cada captura; un solo verde pequeño marca lo que está en producción. Una familia, Host Grotesk, en peso medio, con títulos en minúscula y espaciado cerrado. Bordes redondeados suaves solo en escenarios y capturas; separadores de un pixel; sin mayúsculas espaciadas, sin etiquetas sobre los títulos, sin tarjetas.
 
-STORY: El reclutador lee nombre, rol, estudios y que busca práctica; recorre los tres sistemas de un vistazo como filas; abre uno y ve captura, recorrido del proceso, stack y links a sitio y código; sigue a la experiencia, otra hoja con fechas, y al contacto.
+STORY: El reclutador lee nombre, rol, que busca práctica y el correo; ve de inmediato la captura de Tienda Invisible a todo el ancho; baja por los tres sistemas, cada uno con qué resuelve, estado, stack, el texto, el recorrido del proceso en pasos y links a sitio y código; sigue a experiencia y habilidades en dos columnas editoriales, y termina en el contacto.
 
-FIRST VIEWPORT: Cabecera de hoja: nombre a la izquierda en grande, a la derecha un bloque de datos (rol, estudios, busca, contacto con el correo como acción principal). Debajo, la tabla de producción a todo el ancho con la primera fila abierta mostrando la captura de Tienda Invisible.
+FIRST VIEWPORT: Arriba, el nombre grande en peso medio a la izquierda y a la derecha rol, estudios, búsqueda y el correo como acción principal; debajo, sin más texto de por medio, el escenario con la captura de Tienda Invisible a todo el ancho.
 
-FORM: Hoja de producción, puesto 1 de mi lista ordenada (IMPECCABLE’S PICK); seed:20ac18d25d89854c. Interacción firma: filas que se abren como details; al abrir, el destacador pasa sobre el estado una vez.
+FORM: Canon ejecutado contra rauno.me, paco.me y brittanychiang.com; elegido por el usuario al rechazar la mano audaz ("tiene que ser bien limpio"); seed:20ac18d25d89854c. Interacción firma: al entrar en pantalla cada captura sube un poco y se asienta sobre su escenario (scroll-driven, sin JavaScript, apagada con reduced motion).
 
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance

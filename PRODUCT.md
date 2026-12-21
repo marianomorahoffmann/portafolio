@@ -37,6 +37,8 @@ El reclutador llega desde el CV o un mensaje, en escritorio o teléfono, revisa 
 
 Pedidos explícitos del dueño: minimalista y moderno; que no parezca plantilla ni "hecho con IA"; nada del vinilo de la versión anterior. Textos y cifras de la versión anterior se mantienen.
 
+Preferencia permanente (21-dic-2026): tiene que ser "bien limpio", moderno y contemporáneo. Nada temático ni "artístico" en el sentido de mundos o metáforas (descartó la hoja de producción, piel viva, cerámica y pantalla nocturna). Rechazados explícitamente: Archivo y letras angostas en mayúsculas, el aspecto de planilla o tabla, el amarillo de destacador, y que se vea pobre o vacío.
+
 ## Evidence on Hand
 
 - Capturas reales: `public/img/tienda.jpg` (portada del drop), `public/img/caja.jpg` (historial de eventos, montos ocultos), `public/img/sala.jpg` (agenda de la sala).
